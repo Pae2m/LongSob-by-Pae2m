@@ -1,10 +1,10 @@
 :root {
-  --ink: #2b2944;
-  --muted: #6e6c8a;
-  --line: #eae4f7;
-  --purple: #7c5dfa;
-  --purple-dark: #6344e5;
-  --purple-soft: #f2edff;
+  --ink: #4a3426;
+  --muted: #8a7160;
+  --line: #f0e3cc;
+  --purple: #ee8035;
+  --purple-dark: #d4691f;
+  --purple-soft: #fff1d9;
   --mint: #dff9ee;
   --mint-border: #6dd3a8;
   --mint-ink: #176948;
@@ -12,9 +12,9 @@
   --pink-border: #f28ba4;
   --pink-ink: #992946;
   --peach: #fff0e5;
-  --sky: #e6f4ff;
+  --sky: #fff8e6;
   --card: rgba(255, 255, 255, 0.92);
-  --shadow: 0 10px 28px -6px rgba(124, 93, 250, 0.11), 0 4px 10px -4px rgba(43, 41, 68, 0.04);
+  --shadow: 0 10px 28px -6px rgba(238, 128, 53, 0.11), 0 4px 10px -4px rgba(74, 52, 38, 0.04);
 }
 
 * {
@@ -27,12 +27,12 @@ body {
   color: var(--ink);
   line-height: 1.65;
   min-height: 100vh;
-  background-color: #faf7ff;
+  background-color: #fffaf0;
   background-image:
-    radial-gradient(at 8% 4%, #ede4ff 0px, transparent 48%),
-    radial-gradient(at 92% 10%, #dff7f0 0px, transparent 46%),
-    radial-gradient(at 85% 88%, #ffece4 0px, transparent 50%),
-    radial-gradient(at 15% 85%, #e5f3ff 0px, transparent 48%);
+    radial-gradient(at 8% 4%, #fdecc0 0px, transparent 48%),
+    radial-gradient(at 92% 10%, #fff0d6 0px, transparent 46%),
+    radial-gradient(at 85% 88%, #ffe6cc 0px, transparent 50%),
+    radial-gradient(at 15% 85%, #fbf0c8 0px, transparent 48%);
   background-attachment: fixed;
 }
 
@@ -56,14 +56,14 @@ header {
   -webkit-backdrop-filter: blur(12px);
   border: 1.5px solid rgba(255, 255, 255, 0.9);
   border-radius: 999px;
-  box-shadow: 0 6px 20px rgba(124, 93, 250, 0.07);
+  box-shadow: 0 6px 20px rgba(238, 128, 53, 0.07);
 }
 
 .brand {
   font-weight: 800;
   font-size: 19px;
   letter-spacing: -0.4px;
-  background: linear-gradient(135deg, #7c5dfa 0%, #ec6ead 100%);
+  background: linear-gradient(135deg, #ee8035 0%, #7a5640 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-flex;
@@ -113,7 +113,7 @@ p {
 }
 
 .hero {
-  background: linear-gradient(135deg, #f0eaff 0%, #e4f8f1 55%, #fff0ea 100%);
+  background: linear-gradient(135deg, #fff8ea 0%, #e4f8f1 55%, #fff0ea 100%);
   border: 2px solid #ffffff;
   padding: 30px 26px;
   position: relative;
@@ -148,7 +148,7 @@ p {
 }
 
 .stat:nth-child(1) {
-  background: linear-gradient(145deg, #ffffff, #f3eeff);
+  background: linear-gradient(145deg, #ffffff, #fff9ee);
 }
 
 .stat:nth-child(2) {
@@ -204,15 +204,15 @@ p {
 }
 
 .chapter:hover {
-  border-color: #cbbcf9;
+  border-color: #f6d3ac;
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(124, 93, 250, 0.08);
+  box-shadow: 0 6px 16px rgba(238, 128, 53, 0.08);
 }
 
 .chapter:has(input:checked) {
-  background: linear-gradient(145deg, #f5f1ff 0%, #ede6ff 100%);
-  border-color: #9e87fc;
-  box-shadow: 0 6px 16px rgba(124, 93, 250, 0.12);
+  background: linear-gradient(145deg, #fffaf1 0%, #fff7e6 100%);
+  border-color: #f2a560;
+  box-shadow: 0 6px 16px rgba(238, 128, 53, 0.12);
 }
 
 .chapter input {
@@ -308,8 +308,8 @@ select {
 }
 
 button:hover:not(:disabled) {
-  border-color: #c5b4fa;
-  background: #faf8ff;
+  border-color: #f6d3ac;
+  background: #fffdf8;
   transform: translateY(-1px);
 }
 
@@ -326,21 +326,21 @@ button:focus-visible,
 select:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid #b49ffc;
+  outline: 3px solid #f5b277;
   outline-offset: 2px;
 }
 
 .primary {
-  background: linear-gradient(135deg, #8668ff 0%, #6f4ef6 100%);
+  background: linear-gradient(135deg, #f59346 0%, #e8742a 100%);
   color: #ffffff;
   border-color: transparent;
-  box-shadow: 0 6px 16px rgba(124, 93, 250, 0.28);
+  box-shadow: 0 6px 16px rgba(238, 128, 53, 0.28);
 }
 
 .primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, #7959fa 0%, #613fe8 100%);
+  background: linear-gradient(135deg, #ee8035 0%, #d4691f 100%);
   border-color: transparent;
-  box-shadow: 0 8px 20px rgba(124, 93, 250, 0.36);
+  box-shadow: 0 8px 20px rgba(238, 128, 53, 0.36);
 }
 
 .wide {
@@ -405,9 +405,9 @@ textarea:focus-visible {
 
 .tag {
   display: inline-block;
-  background: linear-gradient(135deg, #efe9ff, #e4f6ff);
+  background: linear-gradient(135deg, #fff8e9, #fff8e4);
   color: var(--purple-dark);
-  border: 1px solid #dfd5ff;
+  border: 1px solid #f6e3bf;
   border-radius: 99px;
   padding: 5px 14px;
   font-size: 12.5px;
@@ -417,7 +417,7 @@ textarea:focus-visible {
 /* Quiz Progress & Choices */
 .bar {
   height: 11px;
-  background: #ede8fa;
+  background: #fcf5e6;
   border-radius: 99px;
   overflow: hidden;
   margin: 14px 0 22px;
@@ -426,7 +426,7 @@ textarea:focus-visible {
 
 .bar i {
   display: block;
-  background: linear-gradient(90deg, #987eff 0%, #f285b5 50%, #6dd3a8 100%);
+  background: linear-gradient(90deg, #f2c14e 0%, #ee8035 50%, #6dd3a8 100%);
   height: 100%;
   border-radius: 99px;
   transition: width 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -454,8 +454,8 @@ textarea:focus-visible {
 }
 
 .choice:hover:not(:disabled) {
-  background: #f9f6ff;
-  border-color: #b49ffc;
+  background: #fffcf6;
+  border-color: #f5b277;
   transform: translateX(3px);
 }
 
@@ -512,7 +512,7 @@ textarea:focus-visible {
   padding: 16px 18px;
   margin-top: 16px;
   background: var(--purple-soft);
-  border: 1.5px solid #dfd5ff;
+  border: 1.5px solid #f6e3bf;
   font-size: 14.5px;
 }
 
@@ -532,7 +532,7 @@ textarea:focus-visible {
 .score {
   font-size: 52px;
   font-weight: 800;
-  background: linear-gradient(135deg, #7c5dfa 0%, #e65c9c 100%);
+  background: linear-gradient(135deg, #ee8035 0%, #e0a33a 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   line-height: 1.15;
@@ -573,7 +573,7 @@ label {
 select {
   width: 100%;
   margin: 6px 0 14px;
-  background-color: #fcfbff;
+  background-color: #fffefb;
   font-weight: 600;
 }
 
@@ -587,11 +587,11 @@ select {
 
 .levelhint {
   padding: 13px 16px;
-  background: linear-gradient(135deg, #f4f0ff, #eef8ff);
-  border: 1.5px solid #e4dcff;
+  background: linear-gradient(135deg, #fffaf0, #fffaee);
+  border: 1.5px solid #f6e3bf;
   border-radius: 16px;
   font-size: 13.5px;
-  color: #48426d;
+  color: #6f5240;
   margin-bottom: 16px;
 }
 
@@ -602,7 +602,7 @@ select {
   border: 2px solid var(--line);
   border-radius: 16px;
   margin-bottom: 12px;
-  background: #fcfbff;
+  background: #fffefb;
 }
 
 .source-slide {
@@ -633,7 +633,7 @@ details summary {
   object-fit: contain;
   border-radius: 18px;
   border: 2px solid #ffffff;
-  box-shadow: 0 8px 22px rgba(43, 41, 68, 0.08);
+  box-shadow: 0 8px 22px rgba(74, 52, 38, 0.08);
   background: #ffffff;
 }
 
@@ -656,7 +656,7 @@ details summary {
   border: 2px solid var(--line);
   border-radius: 15px;
   font: inherit;
-  background: #fcfbff;
+  background: #fffefb;
   transition: border-color 0.16s, background 0.16s;
 }
 
@@ -666,7 +666,7 @@ details summary {
 }
 
 .profile-form input::placeholder {
-  color: #938fb0 !important;
+  color: #b49a85 !important;
   opacity: 1 !important;
   font-weight: 500;
 }
@@ -702,12 +702,12 @@ details summary {
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.92);
   border: 2px solid #ffffff;
-  box-shadow: 0 4px 14px rgba(124, 93, 250, 0.07);
+  box-shadow: 0 4px 14px rgba(238, 128, 53, 0.07);
 }
 
 .subject-button:hover:not(:disabled) {
   background: #ffffff;
-  border-color: #cbbcf9;
+  border-color: #f6d3ac;
   transform: translateY(-2px);
 }
 
@@ -732,7 +732,7 @@ details summary {
   border: 2px solid var(--line);
   border-radius: 15px;
   font: inherit;
-  background: #fcfbff;
+  background: #fffefb;
 }
 
 .subject-form textarea {
@@ -747,7 +747,7 @@ details summary {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 6px;
-  background: #f3effc;
+  background: #fdf8ee;
   padding: 5px;
   border-radius: 18px;
   margin: 14px 0 6px;
@@ -764,7 +764,7 @@ details summary {
 .profile-menu button[aria-pressed="true"] {
   background: #ffffff;
   color: var(--purple);
-  box-shadow: 0 3px 10px rgba(124, 93, 250, 0.12);
+  box-shadow: 0 3px 10px rgba(238, 128, 53, 0.12);
 }
 
 #studentsNav[aria-current="page"] {
