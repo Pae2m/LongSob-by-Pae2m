@@ -1,0 +1,222 @@
+[
+  [
+    [
+      "fungal-29",
+      "Fungal keratitis",
+      "ภาพแสดงรอยโรคสีขาวที่กระจกตาจากสไลด์เรื่องกระจกตาอักเสบจากเชื้อรา"
+    ],
+    [
+      "viral-21",
+      "HSV keratitis",
+      "แผลเยื่อบุผิวกระจกตาแตกแขนงแบบ dendritic เป็นลักษณะที่สไลด์เน้น"
+    ],
+    [
+      "viral-31",
+      "Adenoviral conjunctivitis",
+      "สไลด์แสดงเยื่อบุตาแดงในหัวข้อเยื่อบุตาอักเสบจาก adenovirus"
+    ],
+    [
+      "parasite-35",
+      "Acanthamoeba keratitis",
+      "ภาพนี้แสดงรอยขุ่นลักษณะเป็นวงที่กระจกตา"
+    ]
+  ],
+  [
+    [
+      "fungal-25",
+      "Cryptococcosis",
+      "ภาพ H&E จากสไลด์แสดง yeast ทรงกลมที่มีแคปซูลหนา"
+    ],
+    [
+      "viral-17",
+      "Hepatitis B",
+      "ภาพชิ้นเนื้อตับมี ground-glass hepatocytes ตามตัวอย่างในสไลด์"
+    ],
+    [
+      "growth-24",
+      "Barrett esophagus",
+      "ภาพส่องกล้องแสดงเยื่อบุหลอดอาหารสีแซลมอนในตัวอย่าง Barrett esophagus"
+    ],
+    [
+      "growth-26",
+      "Myositis ossificans",
+      "ภาพแสดงการเกิดกระดูกในเนื้อเยื่ออ่อนตามตัวอย่างในสไลด์"
+    ]
+  ],
+  [
+    [
+      "parasite-29",
+      "Toxoplasma retinochoroiditis",
+      "ภาพจอประสาทตาแสดงรอยโรคอักเสบและแผลเป็นเก่า"
+    ],
+    [
+      "genetic-37",
+      "Stargardt disease",
+      "ภาพวาดจอประสาทตาแสดงจุดสีเหลืองบริเวณ posterior pole"
+    ],
+    [
+      "genetic-75",
+      "Retinoblastoma",
+      "ภาพชิ้นเนื้อแสดง Flexner–Wintersteiner rosettes"
+    ],
+    [
+      "neoplasia-29",
+      "Cervical carcinoma in situ",
+      "ภาพสไลด์แสดงเซลล์ผิดปกติตลอดความหนาของเยื่อบุปากมดลูก"
+    ]
+  ],
+  [
+    [
+      "fungal-18",
+      "Aspergillosis",
+      "ภาพแสดงเส้นใยมีผนังกั้นและแตกแขนงมุมแหลมตามสไลด์"
+    ],
+    [
+      "fungal-23",
+      "Mucormycosis",
+      "สไลด์เน้นเส้นใยกว้าง ลักษณะคล้ายริบบิ้น และมีผนังกั้นน้อย"
+    ],
+    [
+      "viral-29",
+      "HPV-associated cervical infection",
+      "ภาพแสดงการเปลี่ยนแปลงแบบ koilocytosis ตามสไลด์"
+    ],
+    [
+      "neoplasia-32",
+      "Colonic adenocarcinoma",
+      "ภาพแสดงเนื้องอกต่อมชนิดร้ายในชั้นใต้เยื่อบุลำไส้ใหญ่"
+    ]
+  ],
+  [
+    [
+      "genetic-28",
+      "Retinitis pigmentosa",
+      "ภาพจอประสาทตาจากสไลด์ Retinitis pigmentosa"
+    ],
+    [
+      "genetic-49-deutan",
+      "Deuteranomaly",
+      "สไลด์ระบุภาพช่องนี้เป็น Deuteranomaly"
+    ],
+    [
+      "genetic-49-protan",
+      "Protanopia",
+      "สไลด์ระบุภาพช่องนี้เป็น Protanopia"
+    ],
+    [
+      "genetic-49-tritan",
+      "Tritanopia",
+      "สไลด์ระบุภาพช่องนี้เป็น Tritanopia"
+    ]
+  ],
+  [
+    [
+      "genetic-59",
+      "Aniridia",
+      "ภาพตาในสไลด์ความผิดปกติของม่านตาที่สัมพันธ์กับ PAX6"
+    ],
+    [
+      "genetic-62",
+      "Keratoconus",
+      "ภาพด้านข้างของตาแสดงกระจกตาโป่งเป็นทรงกรวยตามสไลด์"
+    ],
+    [
+      "genetic-68",
+      "Fuchs corneal dystrophy",
+      "ภาพชิ้นเนื้อกระจกตาในสไลด์ Fuchs corneal dystrophy"
+    ],
+    [
+      "genetic-70",
+      "Primary congenital glaucoma",
+      "ภาพตาจากสไลด์ต้อหินแต่กำเนิดชนิดปฐมภูมิ"
+    ]
+  ],
+  [
+    [
+      "growth-14",
+      "Endometrial hyperplasia",
+      "สไลด์แสดงความหนาแน่นของต่อมในเยื่อบุโพรงมดลูกเพิ่มขึ้น"
+    ],
+    [
+      "growth-17",
+      "Wart",
+      "สไลด์ยกหูดเป็นตัวอย่างของ pathologic hyperplasia"
+    ],
+    [
+      "growth-20",
+      "Cerebral atrophy",
+      "ภาพเปรียบเทียบสมองในสไลด์เรื่อง atrophy"
+    ],
+    [
+      "growth-9",
+      "Left ventricular hypertrophy",
+      "ภาพชิ้นเนื้อแสดงผนังหัวใจห้องล่างซ้ายหนาขึ้น"
+    ]
+  ],
+  [
+    [
+      "neoplasia-23-benign",
+      "Leiomyoma",
+      "ภาพก้อนจากกล้ามเนื้อเรียบชนิดไม่ร้ายตามป้ายกำกับในสไลด์"
+    ],
+    [
+      "neoplasia-23-malignant",
+      "Leiomyosarcoma",
+      "ภาพก้อนจากกล้ามเนื้อเรียบชนิดร้ายตามป้ายกำกับในสไลด์"
+    ],
+    [
+      "neoplasia-35",
+      "Metastatic breast carcinoma",
+      "ภาพต่อมน้ำเหลืองรักแร้ที่มีมะเร็งเต้านมแพร่กระจายตามคำบรรยายใต้ภาพ"
+    ],
+    [
+      "nutrition-18",
+      "Rickets",
+      "ภาพเด็กในสไลด์หัวข้อภาวะขาดวิตามิน D แสดงขาโก่ง"
+    ]
+  ],
+  [
+    [
+      "parasite-5",
+      "Ascariasis",
+      "ภาพแสดงตัวเต็มวัยของพยาธิไส้เดือนจากสไลด์ Ascariasis"
+    ],
+    [
+      "parasite-9",
+      "Hookworm infection",
+      "ภาพตัวอย่างจากสไลด์พยาธิปากขอ"
+    ],
+    [
+      "parasite-11",
+      "Filariasis",
+      "ภาพ microfilaria จากสไลด์โรคเท้าช้าง"
+    ],
+    [
+      "parasite-15",
+      "Taeniasis",
+      "ภาพไข่พยาธิตัวตืดตามสไลด์ Taeniasis"
+    ]
+  ],
+  [
+    [
+      "parasite-19",
+      "Opisthorchiasis",
+      "ภาพตัวเต็มวัยของพยาธิใบไม้ตับจากสไลด์ Opisthorchiasis"
+    ],
+    [
+      "parasite-31",
+      "Amebiasis",
+      "ภาพ Entamoeba histolytica จากสไลด์โรคบิดมีตัว"
+    ],
+    [
+      "viral-12",
+      "Measles",
+      "ภาพรอยโรคในเยื่อบุปากที่สไลด์ระบุว่าเป็น Koplik spots"
+    ],
+    [
+      "viral-27",
+      "Herpes zoster ophthalmicus",
+      "สไลด์แสดงผื่นบริเวณหน้าผากและรอบดวงตา"
+    ]
+  ]
+]
