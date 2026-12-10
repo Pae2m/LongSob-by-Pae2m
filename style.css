@@ -71,10 +71,9 @@ header {
   gap: 8px;
 }
 
-.brand::before {
-  content: "✦";
-  -webkit-text-fill-color: #9b82ff;
-  font-size: 16px;
+.brand-icon {
+  flex: none;
+  border-radius: 9px;
 }
 
 .sub {
@@ -819,3 +818,18 @@ details summary {
     transition: none !important;
   }
 }
+.login-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.login-heading h1 { margin: 0; }
+.login-icon {
+  flex: none;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px #6945c840;
+}
+.subject-button { display: flex; align-items: center; gap: 12px; }
+.subject-icon { flex: none; border-radius: 12px; }
+.subject-button-copy { min-width: 0; overflow-wrap: anywhere; }
