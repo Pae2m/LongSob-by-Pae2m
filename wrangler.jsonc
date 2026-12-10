@@ -1,0 +1,15 @@
+{
+  "name": "longsob-by-pae2m",
+  "main": "worker/dispatch.mjs",
+  "compatibility_date": "2024-11-01",
+  "assets": {
+    "directory": "."
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "longsob-db",
+      "database_id": "d2d79717-ca88-41d7-82fc-8f069ba94580"
+    }
+  ]
+}
