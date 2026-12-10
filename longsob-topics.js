@@ -549,8 +549,19 @@ function showSubjects() {
     const ocularAnatomy = subjects.find(item => normalizedName(item.name) === 'ocular anatomy') ?? OCULAR_ANATOMY;
     const items = [PATHOLOGY, ocularAnatomy, ...subjects.filter(item => item !== ocularAnatomy)].map(item => {
         const progress = profileProgress(item.id);
-        const button = node('button', item.name + ' · ' + (item.questions.length ? item.questions.length + ' ข้อ' : 'ยังไม่มีข้อสอบ'), 'subject-button');
-        if (progress?.activeRound) button.append(node('small', 'มีรอบที่ทำค้างไว้'));
+        const button = node('button', '', 'subject-button');
+        const icon = document.createElement('img');
+        icon.className = 'subject-icon';
+        icon.src = item === PATHOLOGY ? '/icons/pathology.png'
+            : item === ocularAnatomy ? '/icons/ocular-anatomy.png' : '/icons/study.png';
+        icon.alt = '';
+        icon.width = 44;
+        icon.height = 44;
+        const copy = node('span', '', 'subject-button-copy');
+        const count = item.questions.length ? item.questions.length + ' ข้อ' : 'ยังไม่มีข้อสอบ';
+        copy.append(node('strong', item.name), node('small', count));
+        if (progress?.activeRound) copy.append(node('small', 'มีรอบที่ทำค้างไว้'));
+        button.append(icon, copy);
         button.onclick = () => openSubject(item);
         return button;
     });
