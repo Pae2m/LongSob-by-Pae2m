@@ -1,41 +1,63 @@
 import {api} from './api.mjs';
 import ocularBank from './ocular-anatomy.json' with {type: 'json'};
+import theoreticalOptometryBank from './theoretical-optometry.json' with {type: 'json'};
 
-// The current quiz renderer uses "chapter" for Pathology-only metadata.
-const questionData = JSON.stringify(ocularBank.map(({id, q, options, answer, why}) => ({
-    id, q, options, answer, why,
-}))).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+function questionData(bank) {
+    // The quiz renderer reserves chapter for Pathology metadata.
+    return JSON.stringify(bank.map(({id, q, options, answer, why}) => ({id, q, options, answer, why})))
+        .replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+}
 
-const connectOcularBank = `<script>
+const connectSubjectBanks = `<script>
 (() => {
     if (typeof OCULAR_ANATOMY === 'undefined' || typeof openSubject !== 'function'
         || typeof showSubjects !== 'function') return;
 
-    const sharedQuestions = ${questionData};
-    OCULAR_ANATOMY.questions = sharedQuestions;
+    OCULAR_ANATOMY.questions = ${questionData(ocularBank)};
+    const theoreticalOptometry = {
+        id: 'theoretical-optometry',
+        name: 'Theoretical Optometry',
+        questions: ${questionData(theoreticalOptometryBank)},
+    };
+    const sharedSubjects = [OCULAR_ANATOMY, theoreticalOptometry];
 
-    const key = question => question.q.normalize('NFC').trim().replace(/\\s+/g, ' ').toLowerCase();
-    const isOcular = item => normalizedName(item.name) === 'ocular anatomy';
+    const questionKey = question => question.q.normalize('NFC').trim().replace(/\\s+/g, ' ').toLowerCase();
     const withSharedQuestions = item => {
-        if (item === OCULAR_ANATOMY) return item;
-        const imported = new Set(item.questions.map(key));
-        const additions = sharedQuestions.filter(question => !imported.has(key(question)));
-        // Preserve the user's subject ID and imported question IDs for resume and scores.
+        const shared = sharedSubjects.find(entry => normalizedName(entry.name) === normalizedName(item.name));
+        if (!shared || shared === item || !shared.questions.length) return item;
+        const imported = new Set(item.questions.map(questionKey));
+        const additions = shared.questions.filter(question => !imported.has(questionKey(question)));
+        // Keep imported subject and question IDs for history and unfinished quizzes.
         return {...item, questions: [...item.questions, ...additions]};
     };
 
+    const questionCount = ({questions}) => questions.length ? questions.length + ' ข้อ' : 'ยังไม่มีข้อสอบ';
     const originalOpenSubject = openSubject;
-    openSubject = item => originalOpenSubject(isOcular(item) ? withSharedQuestions(item) : item);
+    openSubject = item => originalOpenSubject(withSharedQuestions(item));
 
     const originalShowSubjects = showSubjects;
     showSubjects = () => {
         originalShowSubjects();
-        const imported = customSubjects().find(isOcular);
-        if (!imported) return;
-        const button = [...$('subjectList').querySelectorAll('.subject-button')]
-            .find(entry => normalizedName(entry.querySelector('strong')?.textContent ?? '') === 'ocular anatomy');
-        const count = button?.querySelector('small');
-        if (count) count.textContent = withSharedQuestions(imported).questions.length + ' ข้อ';
+        const list = $('subjectList');
+        const importedSubjects = customSubjects();
+        for (const shared of sharedSubjects) {
+            const name = normalizedName(shared.name);
+            const imported = importedSubjects.find(item => normalizedName(item.name) === name);
+            if (imported) {
+                const button = [...list.querySelectorAll('.subject-button')]
+                    .find(entry => normalizedName(entry.querySelector('strong')?.textContent ?? '') === name);
+                const count = button?.querySelector('small');
+                if (count) count.textContent = questionCount(withSharedQuestions(imported));
+            } else if (shared === theoreticalOptometry) {
+                const button = node('button', '', 'subject-button');
+                const copy = node('span', '', 'subject-button-copy');
+                copy.append(node('strong', shared.name), node('small', questionCount(shared)));
+                if (profileProgress(shared.id)?.activeRound) copy.append(node('small', 'มีรอบที่ทำค้างไว้'));
+                button.append(copy);
+                button.onclick = () => openSubject(shared);
+                list.append(button);
+            }
+        }
     };
     $('subjectsBtn').onclick = showSubjects;
 })();
@@ -52,7 +74,7 @@ export default {
 
         return new HTMLRewriter().on('body', {
             element(body) {
-                body.append(connectOcularBank, {html: true});
+                body.append(connectSubjectBanks, {html: true});
             },
         }).transform(response);
     },
