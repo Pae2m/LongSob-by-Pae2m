@@ -55,7 +55,10 @@
 
 #studentsNav[aria-current="page"] { background: var(--soft); color: var(--purple); }
 
-.profile-form input::placeholder { color: var(--muted); opacity: 0.55; }
+.profile-form input::placeholder {
+  color: #475569 !important;
+  opacity: 1 !important;
+  font-weight: 500;
 
 .screen-watermark {
   position: fixed;
