@@ -1,6 +1,57 @@
 import {api} from './api.mjs';
 import ocularBank from './ocular-anatomy.json' with {type: 'json'};
 import theoreticalOptometryBank from './theoretical-optometry.json' with {type: 'json'};
+import siteUpdates from './site-updates.json' with {type: 'json'};
+
+const updateStyles = `<style>
+#siteUpdates {
+    margin: 14px 0 18px;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--purple-soft);
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+#siteUpdates h2 { margin: 0 0 4px; font-size: 1rem; }
+#siteUpdates time { display: block; color: var(--muted); font-size: .875rem; }
+#siteUpdates ul { margin: 6px 0 0; padding-inline-start: 1.3em; }
+#siteUpdates li + li { margin-top: 4px; }
+#siteUpdates details { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 8px; }
+#siteUpdates article + article, #siteUpdates summary + article { margin-top: 10px; }
+</style>`;
+
+const htmlEntities = {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'};
+const escapeHtml = text => text.replace(/[&<>"']/g, character => htmlEntities[character]);
+const updateDate = new Intl.DateTimeFormat('th-TH', {dateStyle: 'medium', timeZone: 'UTC'});
+
+function renderRelease(release) {
+    const timestamp = Date.parse(release.date);
+    const date = Number.isFinite(timestamp)
+        ? '<time datetime="' + escapeHtml(release.date) + '">' + updateDate.format(timestamp) + '</time>'
+        : '';
+    const changes = release.changes.map(change => '<li>' + escapeHtml(change) + '</li>').join('');
+    return '<article>' + date + '<ul>' + changes + '</ul></article>';
+}
+
+function renderUpdates(updates) {
+    if (!Array.isArray(updates)) return '';
+    const releases = updates.flatMap(release => {
+        if (!Array.isArray(release?.changes)) return [];
+        const changes = release.changes.filter(change => typeof change === 'string' && change.trim());
+        return changes.length ? [{date: typeof release.date === 'string' ? release.date : '', changes}] : [];
+    });
+    if (!releases.length) return '';
+
+    const [latest, ...earlier] = releases;
+    const history = earlier.length
+        ? '<details><summary>ดูอัปเดตก่อนหน้า</summary>' + earlier.map(renderRelease).join('') + '</details>'
+        : '';
+    return '<section id="siteUpdates" aria-labelledby="siteUpdatesTitle">'
+        + '<h2 id="siteUpdatesTitle">อัปเดตล่าสุด</h2>' + renderRelease(latest) + history + '</section>';
+}
+
+const updatesSection = renderUpdates(siteUpdates);
 
 function questionData(bank) {
     // The quiz renderer reserves chapter for Pathology metadata.
@@ -72,10 +123,18 @@ export default {
         if (request.method !== 'GET' || !response.ok || !(pathname === '/' || pathname === '/index.html')
             || !response.headers.get('Content-Type')?.includes('text/html')) return response;
 
-        return new HTMLRewriter().on('body', {
+        const rewriter = new HTMLRewriter().on('body', {
             element(body) {
                 body.append(connectSubjectBanks, {html: true});
             },
-        }).transform(response);
+        });
+        if (updatesSection) {
+            rewriter.on('head', {
+                element(head) { head.append(updateStyles, {html: true}); },
+            }).on('#subjectList', {
+                element(list) { list.before(updatesSection, {html: true}); },
+            });
+        }
+        return rewriter.transform(response);
     },
 };
