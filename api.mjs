@@ -102,30 +102,6 @@ function validProgress(value) {
             && Number.isInteger(value.activeRound.index)));
 }
 
-async function resetAccounts(request, env) {
-    const authorization = request.headers.get('Authorization') ?? '';
-    if (!env.RESET_KEY || !sameVerifier(authorization, 'Bearer ' + env.RESET_KEY)) {
-        return json({error: 'forbidden'}, 403);
-    }
-    const db = env.DB;
-    if (await db.prepare('SELECT name FROM site_reset WHERE name = ?').bind(resetName).first()) {
-        return json({ok: true, alreadyDone: true});
-    }
-    if (!pinPattern.test(env.ADMIN_INITIAL_PIN ?? '')) return json({error: 'unavailable'}, 503);
-    const salt = hex(crypto.getRandomValues(new Uint8Array(16)));
-    const digest = await verifier(env, adminId, salt, env.ADMIN_INITIAL_PIN);
-    const results = await db.batch([
-        db.prepare('INSERT INTO site_reset (name) VALUES (?)').bind(resetName),
-        db.prepare('DELETE FROM progress WHERE student_id != ?').bind(adminId),
-        db.prepare('DELETE FROM accounts WHERE student_id != ?').bind(adminId),
-        db.prepare('DELETE FROM sessions'),
-        db.prepare('DELETE FROM auth_limits'),
-        db.prepare('INSERT INTO accounts (student_id, nickname, salt, verifier) VALUES (?, ?, ?, ?) ON CONFLICT(student_id) DO UPDATE SET nickname = excluded.nickname, salt = excluded.salt, verifier = excluded.verifier, suspended = 0')
-            .bind(adminId, 'เพลง', salt, digest),
-    ]);
-    return json({ok: true, removedAccounts: results[2].meta.changes});
-}
-
 async function listStudents(request, db, session) {
     if (session.studentId !== adminId) return json({error: 'forbidden'}, 403);
     const {after = ''} = await request.json();
@@ -194,13 +170,13 @@ function validSyncedData(progress) {
 }
 
 export async function api(request, env, path) {
+    if (path === '/api/maintenance/reset') return json({error: 'not_found'}, 404);
     if (request.method !== 'POST') return json({error: 'method'}, 405);
     const requestOrigin = request.headers.get('Origin');
     if (requestOrigin && requestOrigin !== new URL(request.url).origin) return json({error: 'origin'}, 403);
     if (!env.DB || !env.PIN_SECRET) return json({error: 'unavailable'}, 503);
 
     try {
-        if (path === '/api/maintenance/reset') return await resetAccounts(request, env);
         if (!await env.DB.prepare('SELECT name FROM site_reset WHERE name = ?').bind(resetName).first()) {
             return json({error: 'unavailable'}, 503);
         }
