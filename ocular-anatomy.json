@@ -1,1 +1,3303 @@
 
+[
+  {
+    "id": "oa-001",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "3",
+    "q": "ชั้นนอกของ optic cup พัฒนาเป็นอะไร",
+    "options": [
+      "Sclera",
+      "Neural retina",
+      "Lens epithelium",
+      "RPE"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 3"
+  },
+  {
+    "id": "oa-002",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "5",
+    "q": "เซลล์ใดทำหน้าที่ scotopic vision",
+    "options": [
+      "Ganglion cell",
+      "Bipolar cell",
+      "Rod",
+      "Cone"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 5"
+  },
+  {
+    "id": "oa-003",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "5",
+    "q": "เซลล์ใดเกี่ยวข้องกับ photopic color vision",
+    "options": [
+      "Rod",
+      "Amacrine cell",
+      "Müller cell",
+      "Cone"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 5"
+  },
+  {
+    "id": "oa-004",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "7",
+    "q": "ขอบหน้าสุดของ retina เรียกว่าอะไร",
+    "options": [
+      "Optic disc",
+      "Foveola",
+      "Ora serrata",
+      "Equator"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 7"
+  },
+  {
+    "id": "oa-005",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "8",
+    "q": "บริเวณใดมี retina บางที่สุดในตัวเลือก",
+    "options": [
+      "Peripapillary region",
+      "Equator",
+      "Posterior pole",
+      "Ora serrata"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 8"
+  },
+  {
+    "id": "oa-006",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "10",
+    "q": "ชั้นที่อยู่ติด vitreous มากที่สุดคืออะไร",
+    "options": [
+      "RPE",
+      "ONL",
+      "ELM",
+      "ILM"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 10"
+  },
+  {
+    "id": "oa-007",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "10",
+    "q": "Neurosensory retina มีกี่ชั้น",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "6"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 10"
+  },
+  {
+    "id": "oa-008",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "11",
+    "q": "Cell bodies ของ rods และ cones อยู่ในชั้นใด",
+    "options": [
+      "INL",
+      "NFL",
+      "ONL",
+      "IPL"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 11"
+  },
+  {
+    "id": "oa-009",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "11",
+    "q": "ชั้นใดมี synapse ของ photoreceptors กับ bipolar cells",
+    "options": [
+      "OPL",
+      "GCL",
+      "IPL",
+      "ILM"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 11"
+  },
+  {
+    "id": "oa-010",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "13",
+    "q": "เซลล์ใดช่วยเพิ่ม contrast",
+    "options": [
+      "Müller cell",
+      "Ganglion cell",
+      "Horizontal cell",
+      "Rod"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 13"
+  },
+  {
+    "id": "oa-011",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "13",
+    "q": "เซลล์ glia ที่ช่วย retinal homeostasis คืออะไร",
+    "options": [
+      "Bipolar cell",
+      "Cone",
+      "Amacrine cell",
+      "Müller cell"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 13"
+  },
+  {
+    "id": "oa-012",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "13",
+    "q": "Axon ของเซลล์ใดรวมเป็น optic nerve",
+    "options": [
+      "Cone",
+      "Rod",
+      "Horizontal cell",
+      "Ganglion cell"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 13"
+  },
+  {
+    "id": "oa-013",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "31",
+    "q": "ELM เกิดจาก junction ระหว่างเซลล์ใด",
+    "options": [
+      "Rod และ cone เท่านั้น",
+      "Bipolar และ ganglion cells",
+      "Müller cells และ photoreceptors",
+      "RPE และ choroid"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 31"
+  },
+  {
+    "id": "oa-014",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "37",
+    "q": "Outer blood-retinal barrier เกิดจากอะไร",
+    "options": [
+      "Synapses ใน IPL",
+      "Foot processes ของ Müller cells",
+      "Axons ของ ganglion cells",
+      "Tight junctions ของ RPE"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 37"
+  },
+  {
+    "id": "oa-015",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "46",
+    "q": "Outer retina ได้เลือดหลักจากอะไร",
+    "options": [
+      "Choriocapillaris",
+      "Central retinal artery",
+      "Superior ophthalmic vein",
+      "Vortex vein"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 46"
+  },
+  {
+    "id": "oa-016",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "46",
+    "q": "Inner retina ได้เลือดหลักจากอะไร",
+    "options": [
+      "Hyaloid artery",
+      "Central retinal artery",
+      "Vortex vein",
+      "Choriocapillaris"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Retina · หน้า PDF 46"
+  },
+  {
+    "id": "oa-017",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "52",
+    "q": "Macula อยู่ด้านใดของ optic nerve",
+    "options": [
+      "Nasal",
+      "Anterior",
+      "Superior โดยตรง",
+      "Temporal"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 52"
+  },
+  {
+    "id": "oa-018",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "58",
+    "q": "Foveola มีเส้นผ่านศูนย์กลางประมาณเท่าใด",
+    "options": [
+      "1.5 mm",
+      "6 mm",
+      "350 µm",
+      "4 mm"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 58"
+  },
+  {
+    "id": "oa-019",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "58",
+    "q": "ลักษณะหลอดเลือดของ foveola คืออะไร",
+    "options": [
+      "มี vortex veins",
+      "มี central retinal vein",
+      "มี capillaries หนาแน่น",
+      "Avascular"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 58"
+  },
+  {
+    "id": "oa-020",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "19",
+    "q": "Visual pigment ของ rod คืออะไร",
+    "options": [
+      "Rhodopsin",
+      "Melanin",
+      "Collagen IV",
+      "Hyaluronan"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 19"
+  },
+  {
+    "id": "oa-021",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "2",
+    "q": "Uvea ประกอบด้วยอะไร",
+    "options": [
+      "Iris, ciliary body, choroid",
+      "Lens, vitreous, retina",
+      "Iris, cornea, sclera",
+      "Cornea, sclera, retina"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 2"
+  },
+  {
+    "id": "oa-022",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "3",
+    "q": "ข้อใดเป็นตำแหน่งที่ uvea ยึดติด sclera แน่น",
+    "options": [
+      "Scleral spur",
+      "Pupillary margin",
+      "Lens equator",
+      "Foveola"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 3"
+  },
+  {
+    "id": "oa-023",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "4",
+    "q": "Iris แบ่งช่องใดออกจากกัน",
+    "options": [
+      "Vitreous และ sclera",
+      "Cornea และ sclera",
+      "Retina และ choroid",
+      "Anterior และ posterior chambers"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 4"
+  },
+  {
+    "id": "oa-024",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "7",
+    "q": "Aqueous humor ผ่าน iris stroma ได้อย่างไร",
+    "options": [
+      "ผ่าน optic canal",
+      "ผ่าน lens nucleus",
+      "ไหลผ่าน loose stroma ได้",
+      "ผ่านไม่ได้เลย"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 7"
+  },
+  {
+    "id": "oa-025",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "8",
+    "q": "ส่วนหนาที่สุดของ iris คืออะไร",
+    "options": [
+      "Iris root",
+      "Collarette",
+      "Pupil",
+      "Posterior chamber"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 8"
+  },
+  {
+    "id": "oa-026",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "8",
+    "q": "Anterior border layer มีลักษณะหลอดเลือดอย่างไร",
+    "options": [
+      "Fenestrated capillaries",
+      "Vortex veins",
+      "Avascular",
+      "Large arteries"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 8"
+  },
+  {
+    "id": "oa-027",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "11",
+    "q": "Dilator muscle มีต้นกำเนิดจากอะไร",
+    "options": [
+      "Lens vesicle",
+      "Mesenchyme",
+      "Surface ectoderm",
+      "Neuroectoderm"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 11"
+  },
+  {
+    "id": "oa-028",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "11",
+    "q": "ระบบประสาทที่ควบคุม dilator muscle ในเชิงหน้าที่คืออะไร",
+    "options": [
+      "Parasympathetic",
+      "CN II โดยตรง",
+      "Sympathetic",
+      "Somatic sensory"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 11"
+  },
+  {
+    "id": "oa-029",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "12",
+    "q": "Sphincter muscle อยู่ที่ใด",
+    "options": [
+      "Ora serrata",
+      "Choroid",
+      "Deep stroma ใกล้ pupillary margin",
+      "Lens equator"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 12"
+  },
+  {
+    "id": "oa-030",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "13",
+    "q": "Postganglionic fibers ไป iris sphincter ผ่านอะไร",
+    "options": [
+      "Short ciliary nerves",
+      "Optic nerve",
+      "Trochlear nerve",
+      "Abducens nerve"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 13"
+  },
+  {
+    "id": "oa-031",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "14",
+    "q": "แสงจ้าทำให้กล้ามเนื้อใดหดตัว",
+    "options": [
+      "Lateral rectus",
+      "Sphincter pupillae",
+      "Superior oblique",
+      "Dilator pupillae"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 14"
+  },
+  {
+    "id": "oa-032",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "15",
+    "q": "โครงสร้างที่แบ่ง ciliary zone กับ pupillary zone คืออะไร",
+    "options": [
+      "Collarette",
+      "Equator",
+      "Optic disc",
+      "Ora serrata"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 15"
+  },
+  {
+    "id": "oa-033",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "34",
+    "q": "สีของ iris ขึ้นกับอะไร",
+    "options": [
+      "Pigmentation ของ stromal melanocytes และ posterior epithelium",
+      "Lens nucleus",
+      "Vitreous collagen",
+      "Retinal axons"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 34"
+  },
+  {
+    "id": "oa-034",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "40",
+    "q": "ข้อใดเป็นหน้าที่ของ ciliary body",
+    "options": [
+      "Phototransduction",
+      "ควบคุม lateral rectus",
+      "Aqueous humor formation",
+      "สร้าง optic nerve"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 40"
+  },
+  {
+    "id": "oa-035",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "46",
+    "q": "Pars plicata มี ciliary processes ประมาณกี่อัน",
+    "options": [
+      "10",
+      "25",
+      "70",
+      "120"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 46"
+  },
+  {
+    "id": "oa-036",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "49",
+    "q": "Inner epithelium ของ ciliary body เป็นชนิดใด",
+    "options": [
+      "Pigmented",
+      "Stratified squamous",
+      "Lens fibres",
+      "Nonpigmented"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 49"
+  },
+  {
+    "id": "oa-037",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "49",
+    "q": "Outer epithelium ของ ciliary body เป็นชนิดใด",
+    "options": [
+      "Nonpigmented",
+      "Pigmented",
+      "Ganglion cells",
+      "Photoreceptors"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 49"
+  },
+  {
+    "id": "oa-038",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "55",
+    "q": "Ciliary muscle ชั้นนอกสุดเรียงตัวแบบใด",
+    "options": [
+      "Longitudinal",
+      "Circular",
+      "Radial",
+      "Hexagonal"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 55"
+  },
+  {
+    "id": "oa-039",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "70",
+    "q": "Choriocapillaris มี capillaries ชนิดใด",
+    "options": [
+      "Nonfenestrated",
+      "Fenestrated",
+      "ไม่มี endothelium",
+      "Avascular"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 70"
+  },
+  {
+    "id": "oa-040",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "73",
+    "q": "ชั้นในสุดของ choroid ที่สัมพันธ์กับ RPE คืออะไร",
+    "options": [
+      "Iris stroma",
+      "Haller’s layer",
+      "Sclera",
+      "Bruch’s membrane"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 73"
+  },
+  {
+    "id": "oa-041",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "4",
+    "q": "Lens placode เกิดจากอะไร",
+    "options": [
+      "Choroid",
+      "Neuroectoderm",
+      "Surface ectoderm",
+      "Retinal ganglion cells"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 4"
+  },
+  {
+    "id": "oa-042",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "4",
+    "q": "Lens vesicle แยกจาก surface ectoderm ประมาณวันใด",
+    "options": [
+      "70",
+      "27",
+      "33",
+      "120"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 4"
+  },
+  {
+    "id": "oa-043",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "5",
+    "q": "Primary lens fibres คงอยู่เป็นส่วนใด",
+    "options": [
+      "Zonules",
+      "Cortex ชั้นนอกสุด",
+      "Lens capsule",
+      "Embryonic nucleus"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 5"
+  },
+  {
+    "id": "oa-044",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "5",
+    "q": "Secondary lens fibres เกิดจากเซลล์บริเวณใด",
+    "options": [
+      "Choroid",
+      "Equatorial anterior epithelium",
+      "RPE",
+      "Posterior epithelium ของ mature lens"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 5"
+  },
+  {
+    "id": "oa-045",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "6",
+    "q": "โครงสร้างที่เลี้ยง lens ระยะ embryonic และ fetal คืออะไร",
+    "options": [
+      "Central retinal artery",
+      "Tunica vasculosa lentis",
+      "Schlemm canal",
+      "Vortex vein"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 6"
+  },
+  {
+    "id": "oa-046",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "7",
+    "q": "Lens อยู่ตำแหน่งใด",
+    "options": [
+      "หลัง retina",
+      "หลัง iris หน้า vitreous",
+      "ใน optic canal",
+      "หน้า cornea"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 7"
+  },
+  {
+    "id": "oa-047",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "8",
+    "q": "ผิวด้านใดของ lens โค้งมากกว่า",
+    "options": [
+      "Equator",
+      "Anterior surface",
+      "ทั้งสองเท่ากันเสมอ",
+      "Posterior surface"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 8"
+  },
+  {
+    "id": "oa-048",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "9",
+    "q": "Refractive power ของ lens ตามสไลด์ประมาณเท่าใด",
+    "options": [
+      "5–6 D",
+      "40–45 D",
+      "16–17 D",
+      "60–65 D"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 9"
+  },
+  {
+    "id": "oa-049",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "9",
+    "q": "Refractive index ของ nucleus ประมาณเท่าใด",
+    "options": [
+      "1.60",
+      "1.42",
+      "1.38",
+      "1.00"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 9"
+  },
+  {
+    "id": "oa-050",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "11",
+    "q": "Mature lens มี epithelium ที่ด้านใด",
+    "options": [
+      "Posterior เท่านั้น",
+      "ทั้งสองด้าน",
+      "ไม่มีทั้งสองด้าน",
+      "Anterior เท่านั้น"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 11"
+  },
+  {
+    "id": "oa-051",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "12",
+    "q": "Lens capsule ประกอบหลักด้วย collagen ชนิดใด",
+    "options": [
+      "Type III",
+      "Type II",
+      "Type I",
+      "Type IV"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 12"
+  },
+  {
+    "id": "oa-052",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "12",
+    "q": "Lens capsule ติดสีใดตามสไลด์",
+    "options": [
+      "PAS-negative",
+      "Melanin เท่านั้น",
+      "ไม่ติดสีทุกชนิด",
+      "PAS-positive"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 12"
+  },
+  {
+    "id": "oa-053",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "13",
+    "q": "Lens capsule บางที่สุดใกล้บริเวณใด",
+    "options": [
+      "Posterior pole",
+      "Anterior pole",
+      "Equator",
+      "Anterior surface"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 13"
+  },
+  {
+    "id": "oa-054",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "15",
+    "q": "บริเวณที่มี metabolic activity สูงที่สุดใน lens คืออะไร",
+    "options": [
+      "Lens epithelium",
+      "Embryonic nucleus",
+      "Zonules",
+      "Lens capsule"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 15"
+  },
+  {
+    "id": "oa-055",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "19",
+    "q": "Zone ใดมี active proliferation และ fibre formation",
+    "options": [
+      "Vitreous cortex",
+      "Germinative zone",
+      "Posterior pole",
+      "Central zone"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 19"
+  },
+  {
+    "id": "oa-056",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "25",
+    "q": "Lens sutures คืออะไร",
+    "options": [
+      "แนวที่ปลาย lens fibres มาพบกัน",
+      "รอยต่อ iris กับ ciliary body",
+      "แนวที่หลอดเลือดผ่าน",
+      "ชั้น RPE"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 25"
+  },
+  {
+    "id": "oa-057",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "43",
+    "q": "Collagen หลักใน vitreous คือชนิดใด",
+    "options": [
+      "Type II",
+      "Type IV",
+      "Type I",
+      "Type III"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 43"
+  },
+  {
+    "id": "oa-058",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "43",
+    "q": "สารใดช่วยคง hydrated gel matrix ของ vitreous",
+    "options": [
+      "Rhodopsin",
+      "Melanin",
+      "Crystallin",
+      "Hyaluronan"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 43"
+  },
+  {
+    "id": "oa-059",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "49",
+    "q": "Hyalocytes พบสัมพันธ์กับบริเวณใด",
+    "options": [
+      "Iris sphincter",
+      "Optic chiasm",
+      "Lens nucleus",
+      "Cortical vitreous"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 49"
+  },
+  {
+    "id": "oa-060",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "55",
+    "q": "Vitreous ยึดติดแน่นที่สุดที่ใด",
+    "options": [
+      "Optic canal",
+      "Vitreous base",
+      "Corneal epithelium",
+      "Lens nucleus"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 55"
+  },
+  {
+    "id": "oa-061",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "4",
+    "q": "เส้นประสาทใดเลี้ยง lateral rectus",
+    "options": [
+      "CN III",
+      "CN IV",
+      "CN VII",
+      "CN VI"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 4"
+  },
+  {
+    "id": "oa-062",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "4",
+    "q": "เส้นประสาทใดเลี้ยง superior oblique",
+    "options": [
+      "CN V1",
+      "CN VI",
+      "CN IV",
+      "CN III"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 4"
+  },
+  {
+    "id": "oa-063",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "4",
+    "q": "กล้ามเนื้อใดยกเปลือกตาบน",
+    "options": [
+      "Lateral rectus",
+      "Orbicularis oculi",
+      "Levator palpebrae superioris",
+      "Superior oblique"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 4"
+  },
+  {
+    "id": "oa-064",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "5",
+    "q": "Optic canal มีโครงสร้างใดผ่าน",
+    "options": [
+      "CN II และ ophthalmic artery",
+      "CN III และ CN IV",
+      "CN V2 และ zygomatic nerve",
+      "CN VII และ CN VI"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 5"
+  },
+  {
+    "id": "oa-065",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "5",
+    "q": "CN III เข้าสู่ orbit ผ่านช่องใด",
+    "options": [
+      "Pupillary margin",
+      "Superior orbital fissure",
+      "Optic canal",
+      "Inferior orbital fissure"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 5"
+  },
+  {
+    "id": "oa-066",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "6",
+    "q": "CN III parasympathetic ควบคุมกล้ามเนื้อใด",
+    "options": [
+      "Dilator pupillae เท่านั้น",
+      "Lateral rectus และ superior oblique",
+      "Sphincter pupillae และ ciliary muscle",
+      "Orbicularis oculi"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 6"
+  },
+  {
+    "id": "oa-067",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "8",
+    "q": "Preganglionic parasympathetic ของ CN III มาจาก nucleus ใด",
+    "options": [
+      "Trochlear nucleus",
+      "Abducens nucleus",
+      "Edinger–Westphal nucleus",
+      "Lateral geniculate nucleus"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 8"
+  },
+  {
+    "id": "oa-068",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "8",
+    "q": "Caudal central nucleus ควบคุมกล้ามเนื้อใดแบบ bilateral",
+    "options": [
+      "Medial rectus",
+      "Lateral rectus",
+      "Superior oblique",
+      "Levator palpebrae superioris"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 8"
+  },
+  {
+    "id": "oa-069",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "11",
+    "q": "Superior division ของ CN III เลี้ยงกล้ามเนื้อใด",
+    "options": [
+      "Superior rectus และ LPS",
+      "Superior oblique และ inferior oblique",
+      "Medial rectus และ inferior rectus",
+      "Lateral rectus และ LPS"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 11"
+  },
+  {
+    "id": "oa-070",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "12",
+    "q": "รากใด synapse ที่ ciliary ganglion",
+    "options": [
+      "Sensory root",
+      "Parasympathetic root",
+      "Sympathetic root",
+      "ทั้งสามราก"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 12"
+  },
+  {
+    "id": "oa-071",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "13",
+    "q": "Ptosis ร่วมกับตา down and out สอดคล้องกับอะไร",
+    "options": [
+      "CN VI palsy",
+      "CN IV palsy",
+      "CN V1 lesion",
+      "CN III palsy"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 13"
+  },
+  {
+    "id": "oa-072",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "14",
+    "q": "CN III palsy ร่วมกับ pupil involvement ต้องระวังสาเหตุใด",
+    "options": [
+      "Lens opacity",
+      "Iris color variation",
+      "Aneurysm",
+      "Vitreous liquefaction"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 14"
+  },
+  {
+    "id": "oa-073",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "15",
+    "q": "Trochlear nucleus อยู่ระดับใด",
+    "options": [
+      "Optic chiasm",
+      "Ciliary ganglion",
+      "Inferior colliculus",
+      "Superior colliculus"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 15"
+  },
+  {
+    "id": "oa-074",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "15",
+    "q": "CN IV ออกจาก midbrain ทางด้านใด",
+    "options": [
+      "Anterior chamber",
+      "Dorsal",
+      "Lateral geniculate nucleus",
+      "Ventral"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 15"
+  },
+  {
+    "id": "oa-075",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "19",
+    "q": "CN VI ทำให้ลูกตาเคลื่อนที่แบบใด",
+    "options": [
+      "Miosis",
+      "Abduction",
+      "Adduction",
+      "Intorsion"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 19"
+  },
+  {
+    "id": "oa-076",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "22",
+    "q": "CN VI palsy ทำให้การเคลื่อนไหวใดจำกัด",
+    "options": [
+      "Accommodation",
+      "Eyelid closure",
+      "Miosis",
+      "Abduction"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 22"
+  },
+  {
+    "id": "oa-077",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "25",
+    "q": "แขนงหลักของ V1 คืออะไร",
+    "options": [
+      "Infraorbital, zygomatic, mandibular",
+      "Optic, trochlear, abducens",
+      "Superior, inferior, medial rectus",
+      "Lacrimal, frontal, nasociliary"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 25"
+  },
+  {
+    "id": "oa-078",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "3",
+    "q": "Afferent limb ของ corneal reflex คือเส้นประสาทใด",
+    "options": [
+      "CN VII",
+      "CN VI",
+      "CN III",
+      "CN V1"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 3"
+  },
+  {
+    "id": "oa-079",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "3",
+    "q": "เส้นประสาทใดควบคุม orbicularis oculi",
+    "options": [
+      "CN VII",
+      "CN IV",
+      "CN II",
+      "CN VI"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 3"
+  },
+  {
+    "id": "oa-080",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "31",
+    "q": "ระบบใดควบคุม pupil constriction และ accommodation",
+    "options": [
+      "CN II motor",
+      "Parasympathetic",
+      "CN VI motor",
+      "Sympathetic"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 31"
+  },
+  {
+    "id": "oa-081",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "2",
+    "q": "Optic nerve คือ cranial nerve คู่ใด",
+    "options": [
+      "CN IV",
+      "CN II",
+      "CN VI",
+      "CN III"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 2"
+  },
+  {
+    "id": "oa-082",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "2",
+    "q": "Optic nerve มีความยาวประมาณเท่าใด",
+    "options": [
+      "47–50 mm",
+      "5–9 mm",
+      "25 mm",
+      "1 mm"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 2"
+  },
+  {
+    "id": "oa-083",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "2",
+    "q": "Optic nerve มี axons ประมาณเท่าใด",
+    "options": [
+      "1.2 ล้าน",
+      "70 ล้าน",
+      "6 ล้าน",
+      "120 ล้าน"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 2"
+  },
+  {
+    "id": "oa-084",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "3",
+    "q": "ส่วนใดยาวที่สุดของ optic nerve ตามสไลด์",
+    "options": [
+      "Intracanalicular",
+      "Intracranial",
+      "Intraorbital",
+      "Intraocular"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 3"
+  },
+  {
+    "id": "oa-085",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "3",
+    "q": "Intraocular part ยาวประมาณเท่าใด",
+    "options": [
+      "47–50 mm",
+      "10–16 mm",
+      "1 mm",
+      "25 mm"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 3"
+  },
+  {
+    "id": "oa-086",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "4",
+    "q": "Optic nerve head มีเส้นผ่านศูนย์กลางเฉลี่ยเท่าใด",
+    "options": [
+      "3 mm",
+      "25 mm",
+      "1.5 mm",
+      "6 mm"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 4"
+  },
+  {
+    "id": "oa-087",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "4",
+    "q": "เหตุใด optic nerve จึงมีขนาดเพิ่มหลัง sclera",
+    "options": [
+      "มี lens capsule",
+      "มี myelin sheath",
+      "มี rod cells",
+      "มี iris stroma"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 4"
+  },
+  {
+    "id": "oa-088",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "4",
+    "q": "ลำดับส่วนของ optic nerve head จากหน้าไปหลังคืออะไร",
+    "options": [
+      "Prelaminar → surface NFL → retrolaminar → lamina cribrosa",
+      "Lamina cribrosa → retrolaminar → surface NFL → prelaminar",
+      "Retrolaminar → lamina cribrosa → prelaminar → surface NFL",
+      "Surface NFL → prelaminar → lamina cribrosa → retrolaminar"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 4"
+  },
+  {
+    "id": "oa-089",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "6",
+    "q": "ISNT rule เรียงความหนา rim อย่างไร",
+    "options": [
+      "Superior ≥ Temporal ≥ Nasal ≥ Inferior",
+      "Nasal ≥ Temporal ≥ Inferior ≥ Superior",
+      "Inferior ≥ Superior ≥ Nasal ≥ Temporal",
+      "Temporal ≥ Nasal ≥ Superior ≥ Inferior"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 6"
+  },
+  {
+    "id": "oa-090",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "7",
+    "q": "เหตุใด intraorbital optic nerve จึงมีแนวคดเล็กน้อย",
+    "options": [
+      "ควบคุมรูม่านตา",
+      "รองรับการเคลื่อนไหวของลูกตา",
+      "เพิ่ม refractive power",
+      "สร้าง aqueous humor"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 7"
+  },
+  {
+    "id": "oa-091",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "8",
+    "q": "Sinuses ใดอยู่ medial ต่อ intracanalicular part",
+    "options": [
+      "Maxillary และ anterior chamber",
+      "Sphenoid และ posterior ethmoidal",
+      "Cavernous และ frontal",
+      "Frontal และ maxillary"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 8"
+  },
+  {
+    "id": "oa-092",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "9",
+    "q": "Intracranial optic nerves มาบรรจบเป็นอะไร",
+    "options": [
+      "Ora serrata",
+      "Ciliary ganglion",
+      "Optic disc",
+      "Optic chiasm"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 9"
+  },
+  {
+    "id": "oa-093",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "10",
+    "q": "โครงสร้างถัดจาก optic tract ใน visual pathway หลักคืออะไร",
+    "options": [
+      "Retina",
+      "Optic disc",
+      "Lateral geniculate nucleus",
+      "Optic chiasm"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 10"
+  },
+  {
+    "id": "oa-094",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "10",
+    "q": "โครงสร้างที่นำสัญญาณจาก LGN ไป visual cortex คืออะไร",
+    "options": [
+      "Optic radiation",
+      "Ciliary nerves",
+      "Optic chiasm",
+      "Optic nerve"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 10"
+  },
+  {
+    "id": "oa-095",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "11",
+    "q": "สาเหตุของ physiological blind spot คืออะไร",
+    "options": [
+      "Optic disc ไม่มี photoreceptors",
+      "Lens ไม่มีหลอดเลือด",
+      "Iris ไม่มี stroma",
+      "Foveola ไม่มี cones"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 11"
+  },
+  {
+    "id": "oa-096",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "13",
+    "q": "การตรวจ RAPD ใช้วิธีใด",
+    "options": [
+      "ตรวจ iris color",
+      "Swinging flashlight test",
+      "Slit lamp ตรวจ lens อย่างเดียว",
+      "วัด corneal curvature"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 13"
+  },
+  {
+    "id": "oa-097",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "17",
+    "q": "C:D ratio ปกติตามตัวอย่างในสไลด์ประมาณเท่าใด",
+    "options": [
+      "1.0",
+      "0.7",
+      "0.9",
+      "0.3"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 17"
+  },
+  {
+    "id": "oa-098",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "26",
+    "q": "AION สัมพันธ์กับหลอดเลือดใดตามสไลด์",
+    "options": [
+      "Vortex vein",
+      "Hyaloid artery",
+      "Superior ophthalmic vein",
+      "Short posterior ciliary artery"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 26"
+  },
+  {
+    "id": "oa-099",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "29",
+    "q": "ภาวะตามัวทันทีหลัง trauma และมี RAPD สอดคล้องกับอะไร",
+    "options": [
+      "Normal iris pigmentation",
+      "Physiologic blind spot",
+      "Traumatic optic neuropathy",
+      "Normal accommodation"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 29"
+  },
+  {
+    "id": "oa-100",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "35",
+    "q": "Optic disc ซีดจาก optic atrophy บ่งชี้ความเสียหายของเซลล์ใด",
+    "options": [
+      "Iris melanocytes",
+      "Lens epithelial cells",
+      "Corneal epithelial cells",
+      "Retinal ganglion cells"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 35"
+  },
+  {
+    "id": "oa-101",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "3",
+    "q": "ช่องศักย์ระหว่าง neural retina กับ RPE มีความสำคัญอย่างไรในพัฒนาการของจอตา?",
+    "options": [
+      "กลายเป็น optic canal เมื่อโตเต็มที่",
+      "สร้าง ciliary processes หลังคลอด",
+      "อาจเปิดออกเมื่อเกิด retinal detachment",
+      "เชื่อมต่อกับ anterior chamber โดยตรง"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 3 · ชั้นทั้งสองพัฒนาจาก optic cup และช่องระหว่างชั้นเป็นตำแหน่งที่จอตาแยกจาก RPE ได้"
+  },
+  {
+    "id": "oa-102",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "8",
+    "q": "ตามตัวเลขในสไลด์ บริเวณ peripapillary retina หนาประมาณเท่าใด?",
+    "options": [
+      "5.50 มม.",
+      "0.10 มม.",
+      "1.50 มม.",
+      "0.56 มม."
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 8 · สไลด์เปรียบเทียบ peripapillary region ที่ 0.56 มม. กับ equator และ ora serrata ที่บางกว่า"
+  },
+  {
+    "id": "oa-103",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "11",
+    "q": "ปลาย synaptic terminal ของ cone มีชื่อว่าอะไร?",
+    "options": [
+      "Cone pedicle",
+      "Rod spherule",
+      "Connecting cilium",
+      "Müller endfoot"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 11 · Cone ใช้ปลายแบบ pedicle ส่วน rod ใช้ปลายแบบ spherule"
+  },
+  {
+    "id": "oa-104",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "11, 27",
+    "q": "Cell bodies ของ bipolar และ amacrine cells อยู่ในชั้นจอตาใด?",
+    "options": [
+      "Ganglion cell layer",
+      "Nerve fibre layer",
+      "Inner nuclear layer",
+      "Outer nuclear layer"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 11, 27 · INL มีตัวเซลล์ของ bipolar, amacrine, horizontal และ Müller cells"
+  },
+  {
+    "id": "oa-105",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "18",
+    "q": "บริเวณใดของ photoreceptor มีไมโทคอนเดรียมากตามแผนภาพ?",
+    "options": [
+      "Outer segment disc",
+      "Inner segment",
+      "Synaptic ending เท่านั้น",
+      "Connecting cilium"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Retina · หน้า PDF 18 · แผนภาพแสดงการสะสมของไมโทคอนเดรียใน inner segment"
+  },
+  {
+    "id": "oa-106",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "18",
+    "q": "โครงสร้างใดเชื่อม inner segment กับ outer segment ของ photoreceptor?",
+    "options": [
+      "Desmosome ของ RPE",
+      "Müller endfoot",
+      "Cone pedicle",
+      "Connecting cilium"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 18 · Connecting cilium เป็นทางเชื่อมระหว่างสอง segment ของ photoreceptor"
+  },
+  {
+    "id": "oa-107",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "22",
+    "q": "มองหาจุดเล็กสีเหลืองขาวที่เรียกว่า Gunn’s dots ได้บริเวณใดตามสไลด์?",
+    "options": [
+      "Lens equator",
+      "Lateral geniculate nucleus",
+      "Ora serrata",
+      "Optic chiasm"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 22 · สไลด์ชี้ Gunn’s dots ที่บริเวณ ora serrata"
+  },
+  {
+    "id": "oa-108",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "24",
+    "q": "Axons ของ ganglion cells ใน retinal nerve fibre layer มีลักษณะของ myelin อย่างไร?",
+    "options": [
+      "มี myelin หุ้มโดย RPE",
+      "มี myelin หนาตั้งแต่ในจอตา",
+      "ยังไม่มี myelin ในชั้นนี้",
+      "มี myelin เฉพาะตรง foveola"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 24 · เส้นใยใน NFL ไม่มี myelin และการมี myelin สัมพันธ์กับบริเวณด้านหลัง lamina cribrosa"
+  },
+  {
+    "id": "oa-109",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "25, 51",
+    "q": "Ganglion cell layer บริเวณ macula ต่างจากบริเวณรอบนอกอย่างไร?",
+    "options": [
+      "ถูกแทนด้วย RPE ทั้งชั้น",
+      "ไม่มีตัวเซลล์ใน macula ทั้งบริเวณ",
+      "มี ganglion cell เพียงชั้นเดียวทุกตำแหน่ง",
+      "ตัวเซลล์เรียงซ้อนหลายชั้น"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 25, 51 · บริเวณ macula พบ ganglion cells หลายชั้น ขณะที่รอบนอกมักเป็นชั้นเดียว"
+  },
+  {
+    "id": "oa-110",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "26",
+    "q": "ปลาย axon ของ bipolar cell ติดต่อกับ dendrite ของ ganglion cell ในชั้นใด?",
+    "options": [
+      "Inner plexiform layer",
+      "Outer nuclear layer",
+      "Outer plexiform layer",
+      "Internal limiting membrane"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 26 · IPL เป็นบริเวณที่ bipolar ส่งสัญญาณต่อให้ ganglion cells"
+  },
+  {
+    "id": "oa-111",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "27",
+    "q": "ใน inner nuclear layer ตัวเซลล์ของ horizontal cells อยู่เอนไปทางด้านใด?",
+    "options": [
+      "ด้านในชิด ganglion cell layer",
+      "ด้านในใกล้ vitreous โดยตรง",
+      "ด้านนอกใกล้ outer plexiform layer",
+      "ด้านนอกอยู่ใน choroid"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Retina · หน้า PDF 27 · Horizontal cells อยู่ด้านนอกของ INL ส่วน amacrine cells อยู่ด้านใน"
+  },
+  {
+    "id": "oa-112",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "33, 34",
+    "q": "เซลล์ใดทำหน้าที่ phagocytose ส่วนปลายของ photoreceptor outer segments?",
+    "options": [
+      "Retinal pigment epithelial cells",
+      "Horizontal cells",
+      "Bipolar cells",
+      "Ganglion cells"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 33, 34 · RPE กำจัด outer segment ที่สึกและช่วยให้ photoreceptor ต่ออายุส่วนปลายได้"
+  },
+  {
+    "id": "oa-113",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "34, 36",
+    "q": "เมลานินใน RPE ช่วยเพิ่มคุณภาพภาพบนจอตาด้วยกลไกใด?",
+    "options": [
+      "เพิ่มการหักเหแสงของกระจกตา",
+      "ดูดซับแสงกระเจิงภายในลูกตา",
+      "สร้าง myelin ให้ bipolar cells",
+      "เพิ่มเลือดเข้าสู่ foveola"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Retina · หน้า PDF 34, 36 · เมลานินช่วยลดแสงสะท้อนหรือแสงกระเจิงที่รบกวนภาพ"
+  },
+  {
+    "id": "oa-114",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "41",
+    "q": "ชั้นกลางของ Bruch’s membrane ในแผนภาพห้าชั้นคืออะไร?",
+    "options": [
+      "RPE basement membrane",
+      "Elastic layer",
+      "Outer collagenous layer",
+      "Inner collagenous layer"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Retina · หน้า PDF 41 · ชั้น elastic อยู่ระหว่าง inner และ outer collagenous layers"
+  },
+  {
+    "id": "oa-115",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "45",
+    "q": "Superficial vascular plexus ของ retina อยู่สัมพันธ์กับชั้นใดมากที่สุดตามแผนภาพ?",
+    "options": [
+      "Outer nuclear layer และ RPE",
+      "Choriocapillaris และ Bruch’s membrane",
+      "Photoreceptor outer segments",
+      "Nerve fibre layer และ ganglion cell layer"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 45 · แผนภาพวาง superficial plexus ในจอตาด้านใน ใกล้ NFL และ GCL"
+  },
+  {
+    "id": "oa-116",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "47",
+    "q": "เส้นผ่านศูนย์กลางโดยประมาณของ foveal avascular zone ตามสไลด์คือเท่าใด?",
+    "options": [
+      "50 ไมโครเมตร",
+      "1,500 ไมโครเมตร",
+      "5,500 ไมโครเมตร",
+      "500 ไมโครเมตร"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Retina · หน้า PDF 47 · สไลด์ประมาณขนาด FAZ ที่ 500 ไมโครเมตร ซึ่งเป็นการวัดเขตไร้หลอดเลือด"
+  },
+  {
+    "id": "oa-117",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "50, 53",
+    "q": "สารกลุ่ม xanthophyll ที่ทำให้ macula lutea มีโทนเหลืองคือคู่ใด?",
+    "options": [
+      "Rhodopsin และ melanopsin",
+      "Lutein และ zeaxanthin",
+      "Melanin และ hemoglobin",
+      "Collagen และ elastin"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Retina · หน้า PDF 50, 53 · Lutein และ zeaxanthin เป็นรงควัตถุที่อธิบายสีเหลืองของ macula"
+  },
+  {
+    "id": "oa-118",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "53",
+    "q": "รอยเว้าขนาดเล็กที่จุดกลางสุดของ foveola ซึ่งสัมพันธ์กับ foveolar light reflex เรียกว่าอะไร?",
+    "options": [
+      "Umbo",
+      "Ora serrata",
+      "Parafovea",
+      "Perifovea"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 53 · Umbo เป็นรอยเว้าจุดกลางสุดของ foveola"
+  },
+  {
+    "id": "oa-119",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "63",
+    "q": "กลุ่มใยประสาทจาก macula ที่วิ่งค่อนข้างตรงเข้าสู่ด้าน temporal ของ optic disc คือกลุ่มใด?",
+    "options": [
+      "Papillomacular bundle",
+      "Nasal radiating fibres",
+      "Superior arcuate bundle",
+      "Inferior arcuate bundle"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Retina · หน้า PDF 63 · ใยประสาทจาก macula รวมเป็น papillomacular bundle"
+  },
+  {
+    "id": "oa-120",
+    "chapter": "Retina",
+    "topic": "Retina",
+    "page": "63",
+    "q": "แนวใดคั่นระหว่าง superior กับ inferior arcuate retinal nerve fibres?",
+    "options": [
+      "Vertical meridian ของ cornea",
+      "Horizontal raphe",
+      "Ora serrata",
+      "Optic chiasm"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Retina · หน้า PDF 63 · ใย arcuate จาก temporal retina อ้อมเหนือและใต้ macula โดยแยกกันที่ horizontal raphe"
+  },
+  {
+    "id": "oa-121",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "3",
+    "q": "นอกเหนือจาก scleral spur และบริเวณ optic nerve จุดใดเป็นอีกจุดที่ uvea ยึดแน่นกับ sclera ตามสไลด์?",
+    "options": [
+      "ผิว optic cup ตรงกลาง",
+      "กลางกระจกตา",
+      "ตำแหน่งที่ vortex veins ออกจากลูกตา",
+      "ขั้วหน้าเลนส์"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 3 · สามจุดที่สไลด์ระบุคือ scleral spur ทางออกของ vortex veins และ optic nerve"
+  },
+  {
+    "id": "oa-122",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "8",
+    "q": "หลอดเลือดส่วนใหญ่ใน iris stroma วิ่งในแนวใดเมื่อเทียบกับรูม่านตา?",
+    "options": [
+      "แนวเดียวกับ optic nerve",
+      "แนวรัศมี",
+      "วงกลมขนานกับขอบรูม่านตาเท่านั้น",
+      "แนวหน้าหลังเท่านั้น"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 8 · สไลด์แสดงหลอดเลือดที่แผ่ออกในแนวรัศมีเป็นส่วนใหญ่"
+  },
+  {
+    "id": "oa-123",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "12",
+    "q": "Iris sphincter ประกอบด้วยเส้นใยกล้ามเนื้อเรียบเรียงตัวแบบใด?",
+    "options": [
+      "แถบวงกลม",
+      "แผ่นแนวรัศมี",
+      "มัดแนวยาวตามแนว optic nerve",
+      "มัดแนวเฉียงรอบ ciliary body"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 12 · แถบกล้ามเนื้อวงกลมทำให้รูม่านตาเล็กลงเมื่อหด"
+  },
+  {
+    "id": "oa-124",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "14",
+    "q": "ในแสงน้อย รูม่านตาขยายจากการหดตัวของเส้นใยแบบใด?",
+    "options": [
+      "กล้ามเนื้อ ciliary แนวยาว",
+      "กล้ามเนื้อ iris sphincter แนววงกลม",
+      "กล้ามเนื้อ iris dilator แนวรัศมี",
+      "กล้ามเนื้อ orbicularis oculi"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 14 · การหดของเส้นใยแนวรัศมีดึงรูม่านตาให้กว้างขึ้น"
+  },
+  {
+    "id": "oa-125",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "18",
+    "q": "Anterior border layer ของ iris เกิดจากการรวมตัวหนาแน่นของเนื้อเยื่อใด?",
+    "options": [
+      "Fibres ของ lens capsule",
+      "Corneal endothelium",
+      "Iris stroma ที่ผิวหน้า",
+      "Posterior iris epithelium"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 18 · สไลด์อธิบายชั้นนี้เป็น thin condensation ของ stroma"
+  },
+  {
+    "id": "oa-126",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "19",
+    "q": "ในภาพ anterior border layer เซลล์ใดอยู่ชิดผิวหน้ามากกว่า melanocytes?",
+    "options": [
+      "Hyalocytes",
+      "Photoreceptors",
+      "Fibroblasts",
+      "Ganglion cells"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 19 · ภาพอธิบายว่า fibroblasts อยู่ชิดผิวของร่างแหเซลล์มากกว่า melanocytes"
+  },
+  {
+    "id": "oa-127",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "8, 24",
+    "q": "Minor arterial circle ของ iris อยู่บริเวณใดตามภาพสไลด์?",
+    "options": [
+      "Optic disc",
+      "Posterior lens pole",
+      "Collarette",
+      "Scleral spur"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Uvea · หน้า PDF 8, 24 · ภาพเครือข่ายหลอดเลือดของ iris วาง minor arterial circle ที่บริเวณ collarette"
+  },
+  {
+    "id": "oa-128",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "28",
+    "q": "เยื่อบุ iris ชั้นใดอยู่ใกล้ stroma และมีเซลล์ชนิด myoepithelial?",
+    "options": [
+      "Nonpigmented ciliary epithelium",
+      "Retinal pigment epithelium",
+      "Posterior iris epithelium",
+      "Anterior iris epithelium"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 28 · Anterior iris epithelium คือชั้นที่อยู่ถัดจาก stroma และสัมพันธ์กับ dilator"
+  },
+  {
+    "id": "oa-129",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "36",
+    "q": "ม่านตาสีชมพูอ่อนใน albinism ตามสไลด์อธิบายได้ด้วยอะไร?",
+    "options": [
+      "มีเมลานินเพิ่มขึ้นมาก",
+      "เมลานินลดลงจนเห็นเนื้อเยื่อหลอดเลือดชัดขึ้น",
+      "มีเลนส์ขุ่นปิดบัง iris ทั้งหมด",
+      "ไม่มีเลือดไหลใน iris stroma"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 36 · เมื่อเมลานินน้อยลง สีจากเนื้อเยื่อหลอดเลือดข้างใต้จะเด่นขึ้น"
+  },
+  {
+    "id": "oa-130",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "43, 53",
+    "q": "หลัง aqueous humor ไหลผ่าน trabecular meshwork ตามทางระบายปกติ จะเข้าสู่โครงสร้างใด?",
+    "options": [
+      "Canal of Schlemm",
+      "Posterior chamber",
+      "Cloquet’s canal",
+      "Vortex vein โดยตรง"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 43, 53 · ทางระบาย conventional ผ่าน trabecular meshwork เข้าสู่ canal of Schlemm"
+  },
+  {
+    "id": "oa-131",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "42",
+    "q": "ขณะมองวัตถุไกล ciliary muscle มีภาวะใดตามแผนภาพ accommodation?",
+    "options": [
+      "ไม่สัมพันธ์กับระยะวัตถุ",
+      "คลายตัว",
+      "หดเฉพาะที่ iris sphincter",
+      "หดตัวสูงสุด"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 42 · เมื่อมองไกล ciliary muscle คลายตัว ทำให้ zonules ตึงและเลนส์แบนลง"
+  },
+  {
+    "id": "oa-132",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "42",
+    "q": "ขณะเพ่งวัตถุใกล้ zonular fibres เปลี่ยนความตึงอย่างไร?",
+    "options": [
+      "ตึงน้อยลง",
+      "หลุดจาก capsule",
+      "ความตึงคงที่เสมอ",
+      "ตึงขึ้น"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 42 · การหดของ ciliary muscle ลดความตึงบน zonules ทำให้เลนส์นูนขึ้น"
+  },
+  {
+    "id": "oa-133",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "44, 47",
+    "q": "เมื่อมองผิวด้านในของ ciliary body ส่วนใดมีผิวเรียบเมื่อเทียบกับส่วนที่มี ciliary processes?",
+    "options": [
+      "Pars plana",
+      "Iris collarette",
+      "Pupillary ruff",
+      "Pars plicata"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 44, 47 · Pars plana เป็นส่วนเรียบ ส่วน pars plicata เป็นบริเวณที่มี processes"
+  },
+  {
+    "id": "oa-134",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "48",
+    "q": "เส้นใย zonule บางส่วนที่มาจาก pars plana วิ่งไปด้านหน้าทางใดตามสไลด์?",
+    "options": [
+      "วิ่งเหนือผิวกระจกตา",
+      "ผ่านร่องระหว่าง ciliary processes",
+      "ทะลุเลนส์ตรงแกนหน้า–หลัง",
+      "ผ่าน optic canal"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 48 · เส้นใยที่สัมพันธ์กับ pars plana วิ่งผ่านช่องระหว่าง ciliary processes ก่อนถึงเลนส์"
+  },
+  {
+    "id": "oa-135",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "51",
+    "q": "Pigmented ciliary epithelium ต่อเนื่องทางด้านหน้ากับเยื่อบุชั้นใด?",
+    "options": [
+      "Posterior iris epithelium",
+      "Corneal epithelium",
+      "Vitreous cortex",
+      "Anterior iris epithelium"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 51 · ภาพสไลด์ระบุว่าชั้น pigmented ต่อเนื่องไปเป็น anterior iris epithelium"
+  },
+  {
+    "id": "oa-136",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "55",
+    "q": "กล้ามเนื้อ ciliary ชั้นกลางประกอบด้วยเส้นใยแนวใด?",
+    "options": [
+      "Longitudinal เท่านั้น",
+      "Radial หรือ oblique",
+      "Spiral รอบรูม่านตา",
+      "Circular เท่านั้น"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Uvea · หน้า PDF 55 · สามชั้นเรียงจากนอกเข้าในเป็น longitudinal, radial และ circular"
+  },
+  {
+    "id": "oa-137",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "59",
+    "q": "เนื้อเยื่อชั้นนอกสุดของ ciliary body ที่อยู่แนบ sclera เรียกว่าอะไร?",
+    "options": [
+      "Nonpigmented epithelium",
+      "Choriocapillaris",
+      "Bruch’s membrane",
+      "Supraciliaris"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 59 · Supraciliaris เป็น loose connective tissue ชั้นนอกสุดที่อยู่ติด sclera"
+  },
+  {
+    "id": "oa-138",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "65",
+    "q": "ชั้นเปลี่ยนผ่านระหว่าง sclera กับ choroid เรียกว่าอะไร?",
+    "options": [
+      "Choriocapillaris",
+      "Retinal nerve fibre layer",
+      "Anterior border layer",
+      "Suprachoroidal lamina"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 65 · Suprachoroidal lamina มีองค์ประกอบที่สัมพันธ์ทั้งกับ sclera และ choroid"
+  },
+  {
+    "id": "oa-139",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "67, 70",
+    "q": "ในแบบแผนหลอดเลือดของ choroid กลุ่มหลอดเลือดขนาดใหญ่ใกล้ sclera เรียกว่าชั้นใด?",
+    "options": [
+      "Haller’s layer",
+      "Sattler’s layer",
+      "Outer plexiform layer",
+      "Choriocapillaris"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Uvea · หน้า PDF 67, 70 · Haller’s layer เป็นชั้นหลอดเลือดใหญ่ด้านนอกกว่า Sattler’s layer และชั้นเส้นเลือดฝอย"
+  },
+  {
+    "id": "oa-140",
+    "chapter": "Uvea",
+    "topic": "Uvea",
+    "page": "74",
+    "q": "ในภาพ fundus สีเข้มตามสไลด์ มองเห็น choroidal vessels อย่างไรเมื่อเทียบกับ fundus สีอ่อน?",
+    "options": [
+      "เห็นเท่ากันทุกกรณี",
+      "เปลี่ยนไปเป็น retinal vessels",
+      "เห็นชัดกว่าเสมอ",
+      "เห็นได้น้อยกว่า"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Uvea · หน้า PDF 74 · การมีเม็ดสีมากทำให้หลอดเลือดชั้น choroid มองเห็นได้น้อยลง"
+  },
+  {
+    "id": "oa-141",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "4",
+    "q": "Lens placode เปลี่ยนเป็นโครงสร้างใดทันทีเมื่อเริ่มบุ๋มเข้าด้านใน?",
+    "options": [
+      "Lens pit",
+      "Embryonic nucleus",
+      "Vitreous base",
+      "Lens equator"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 4 · Lens placode บุ๋มเป็น lens pit ก่อนปิดตัวเป็น lens vesicle"
+  },
+  {
+    "id": "oa-142",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "4, 5",
+    "q": "เซลล์ผนังด้านใดของ lens vesicle ยืดตัวจนกลายเป็น primary lens fibres?",
+    "options": [
+      "ผนังด้านหลัง",
+      "ผนังด้านข้างเท่านั้น",
+      "ผนังด้านหน้าทั้งหมด",
+      "ผนังด้านหน้าที่ติด iris"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 4, 5 · เซลล์ผนังด้านหลังยืดตัวเข้าไปเติมช่องว่างของ lens vesicle"
+  },
+  {
+    "id": "oa-143",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "7, 34",
+    "q": "ส่วนใดของเลนส์ที่ ciliary zonules มาเกาะพยุงโดยตรงตามสไลด์?",
+    "options": [
+      "Embryonic nucleus ตรงกลาง",
+      "Anterior lens epithelium ที่ขั้วหน้า",
+      "Posterior pole ตรงกลาง",
+      "Outer lens capsule ใกล้ equator"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 7, 34 · Zonules เชื่อม ciliary body กับ capsule บริเวณใกล้ equator"
+  },
+  {
+    "id": "oa-144",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "9",
+    "q": "Anteroposterior thickness ของเลนส์เปลี่ยนอย่างไรระหว่างแรกเกิดกับวัยสูงอายุตามตัวเลขในสไลด์?",
+    "options": [
+      "ลดจากประมาณ 5 เหลือ 3.5 มม.",
+      "เพิ่มจากประมาณ 3.5 เป็นประมาณ 5 มม.",
+      "เพิ่มจากประมาณ 6.5 เป็น 10 มม.",
+      "คงที่ที่ประมาณ 10 มม."
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 9 · สไลด์ให้ความหนาตามแนวหน้าหลังประมาณ 3.5 มม. เมื่อแรกเกิดและอาจถึง 5 มม. ในวัยสูงอายุ"
+  },
+  {
+    "id": "oa-145",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "9",
+    "q": "เส้นผ่านศูนย์กลางเลนส์ตามแนว equator เมื่อถึงช่วงทศวรรษที่สองอยู่ที่ประมาณเท่าใด?",
+    "options": [
+      "15–16 มม.",
+      "1–2 มม.",
+      "3–4 มม.",
+      "9–10 มม."
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 9 · สไลด์ระบุว่าเพิ่มจากประมาณ 6.5 มม. ตอนแรกเกิดเป็นประมาณ 9–10 มม."
+  },
+  {
+    "id": "oa-146",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "10",
+    "q": "ผิวโค้งด้านหลังของเลนส์สัมพันธ์โดยตรงกับรอยเว้าใดของ vitreous?",
+    "options": [
+      "Optic cup",
+      "Foveola",
+      "Orbital fossa",
+      "Patellar fossa"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 10 · ผิวเลนส์ด้านหลังวางในบริเวณ patellar fossa ของวิตรีอัส"
+  },
+  {
+    "id": "oa-147",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "15, 18",
+    "q": "Central zone ของ anterior lens epithelium มีเซลล์รูปร่างเด่นแบบใด?",
+    "options": [
+      "Columnar แบบเดียวกับ germinative zone",
+      "Pseudostratified ciliated",
+      "Cuboidal",
+      "Stratified squamous"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 15, 18 · เซลล์ตรงกลางค่อนข้างเป็นทรงลูกบาศก์และสูงขึ้นเมื่อเข้าใกล้ equator"
+  },
+  {
+    "id": "oa-148",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "17, 20",
+    "q": "นิวเคลียสของ lens fibres ที่กำลังยืดตัวเรียงเป็นแนวใดในภาพตัด?",
+    "options": [
+      "Nuclear bow",
+      "Weiger’s ring",
+      "Cloquet’s canal",
+      "Y-suture"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 17, 20 · นิวเคลียสของเส้นใยที่กำลังเปลี่ยนรูปร่างเรียงเป็นแนวโค้งที่เรียกว่า nuclear bow"
+  },
+  {
+    "id": "oa-149",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "20, 26",
+    "q": "เมื่อเลนส์โตขึ้น เส้นใยที่สร้างใหม่ถูกเติมไว้ด้านใดของเส้นใยเดิม?",
+    "options": [
+      "ตรงกลาง embryonic nucleus",
+      "ด้านนอกของเส้นใยเดิม",
+      "เฉพาะบริเวณขั้วหน้า",
+      "แทนที่เส้นใยเดิมทีละเส้น"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 20, 26 · เส้นใยใหม่เติมที่รอบนอกและทำให้เส้นใยเก่าอยู่ลึกเข้าไป"
+  },
+  {
+    "id": "oa-150",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "23",
+    "q": "เมื่อตัดตามขวาง lens fibres มีรูปร่างโดยประมาณแบบใด?",
+    "options": [
+      "หกเหลี่ยม",
+      "ทรงกลมไม่เป็นเหลี่ยม",
+      "สี่เหลี่ยมจัตุรัส",
+      "สามเหลี่ยม"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 23 · สไลด์แสดงว่าเส้นใยเลนส์หน้าตัดเกือบเป็นรูปหกเหลี่ยม"
+  },
+  {
+    "id": "oa-151",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "23",
+    "q": "รอยต่อแบบ ball-and-socket และ tongue-and-groove ในสไลด์อยู่ระหว่างอะไร?",
+    "options": [
+      "Vitreous cortex กับ retinal ILM",
+      "Anterior epithelium กับ cornea",
+      "Lens capsule กับ ciliary zonules",
+      "Lens fibres ที่อยู่ติดกัน"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 23 · รอยต่อเหล่านี้ช่วยให้เส้นใยเลนส์ข้างเคียงสอดประสานกัน"
+  },
+  {
+    "id": "oa-152",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "24",
+    "q": "เส้นใยเลนส์ที่โตเต็มที่บริเวณกลางเลนส์มีลักษณะของนิวเคลียสอย่างไร?",
+    "options": [
+      "มีนิวเคลียสใหญ่กว่าเส้นใยรอบนอก",
+      "แทบไม่มีนิวเคลียส",
+      "มีนิวเคลียสหลายอันต่อเซลล์เสมอ",
+      "นิวเคลียสเพิ่มจำนวนอยู่ตลอด"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 24 · เส้นใยที่เจริญเต็มที่จะสูญเสียนิวเคลียสและออร์แกเนลล์ส่วนใหญ่"
+  },
+  {
+    "id": "oa-153",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "25",
+    "q": "ลวดลาย suture ด้านหลังในเลนส์ระยะตัวอ่อนเป็นแบบใด?",
+    "options": [
+      "วงกลมปิด",
+      "รูป Y กลับหัว",
+      "รูป Y ตั้งตรง",
+      "เส้นตรงแนวนอน"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 25 · ระยะแรก anterior suture เป็น Y ตั้งตรง ส่วน posterior suture เป็น Y กลับหัว"
+  },
+  {
+    "id": "oa-154",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "26, 27",
+    "q": "lens cortex มีเส้นใยอายุมากหรือน้อยเมื่อเทียบกับ embryonic nucleus?",
+    "options": [
+      "มากกว่า เพราะเป็นชั้นที่ก่อตัวก่อน",
+      "ไม่มีเส้นใยเลนส์",
+      "อายุเท่ากันเสมอ",
+      "น้อยกว่า เพราะสร้างเพิ่มบริเวณขอบ"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 26, 27 · เส้นใยใหม่อยู่ใน cortex รอบนอก ส่วน embryonic nucleus เป็นแกนเก่า"
+  },
+  {
+    "id": "oa-155",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "44",
+    "q": "Posterior hyaloid face อยู่ชิดกับชั้นใดของ retina?",
+    "options": [
+      "Outer plexiform layer",
+      "Outer limiting membrane",
+      "Internal limiting membrane",
+      "Retinal pigment epithelium"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 44 · ผิวด้านหลังของ vitreous สัมผัสด้านในของจอตาตรง ILM"
+  },
+  {
+    "id": "oa-156",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "45",
+    "q": "Wieger’s ligament เป็นแนวยึดระหว่างโครงสร้างใด?",
+    "options": [
+      "Ciliary body กับ anterior iris",
+      "Posterior hyaloid กับ optic chiasm",
+      "Anterior hyaloid กับ posterior lens capsule",
+      "Lens nucleus กับ choroid"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 45 · Wieger’s ligament คือแนวยึดลักษณะวงแหวนของ anterior hyaloid ที่ posterior capsule"
+  },
+  {
+    "id": "oa-157",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "45",
+    "q": "Berger’s space เป็น potential space ระหว่างอะไร?",
+    "options": [
+      "Sclera กับ lateral rectus",
+      "Corneal endothelium กับ iris",
+      "Posterior lens capsule กับ anterior hyaloid face",
+      "Retina กับ choroid"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 45 · ช่องนี้อยู่ภายในวงยึด hyaloideocapsular ระหว่างเลนส์กับผิว vitreous"
+  },
+  {
+    "id": "oa-158",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "42, 50",
+    "q": "Medullary vitreous มีลักษณะอย่างไรเมื่อเทียบกับ cortical vitreous?",
+    "options": [
+      "มีเซลล์เยื่อบุเรียงชั้นชัดเจน",
+      "เส้นใยน้อยกว่าและแทบไม่มีเซลล์",
+      "เป็นส่วนรอบนอกที่หนาแน่นที่สุด",
+      "เส้นใยหนาแน่นกว่าและมี hyalocytes มากกว่า"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 42, 50 · ส่วนกลางของ vitreous มี fibrils เบาบางกว่าส่วน cortex และแทบไม่มีเซลล์"
+  },
+  {
+    "id": "oa-159",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "51",
+    "q": "Cloquet’s canal สัมพันธ์กับทางเดินของหลอดเลือดใดในระยะทารกในครรภ์?",
+    "options": [
+      "Vortex vein",
+      "Short posterior ciliary artery",
+      "Hyaloid artery",
+      "Central retinal vein"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 51 · แนว canal เป็นร่องรอยตามเส้นทางของ fetal hyaloid artery"
+  },
+  {
+    "id": "oa-160",
+    "chapter": "Lens & Vitreous",
+    "topic": "Lens & Vitreous",
+    "page": "52",
+    "q": "Mittendorf dot อยู่ที่ปลายด้านใดของแนว fetal hyaloid artery?",
+    "options": [
+      "ด้านหน้า ที่ posterior lens capsule",
+      "ด้านหน้า ที่ corneal limbus",
+      "ด้านหลัง ที่ optic disc",
+      "ด้านข้าง ที่ ora serrata"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Lens & Vitreous · หน้า PDF 52 · Mittendorf dot อยู่ด้านเลนส์ ส่วน Bergmeister’s papilla อยู่ด้าน optic disc"
+  },
+  {
+    "id": "oa-161",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "5",
+    "q": "ช่อง SOF ย่อมาจากโครงสร้างใดที่เส้นประสาทของเบ้าตาหลายเส้นผ่าน?",
+    "options": [
+      "Supraorbital foramen",
+      "Inferior orbital fissure",
+      "Superior ophthalmic vein",
+      "Superior orbital fissure"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 5 · SOF เป็นช่องทางผ่านของ CN III, IV, V1 และ VI ตามภาพ"
+  },
+  {
+    "id": "oa-162",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "8",
+    "q": "ในแผนภาพ oculomotor nuclear complex nucleus หลักของ CN III ส่งสัญญาณชนิดใด?",
+    "options": [
+      "Hearing sensation",
+      "Somatic motor",
+      "Retinal sensory input",
+      "Olfactory sensation"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 8 · Main motor nucleus ของ CN III ให้ใย somatic motor ไปยังกล้ามเนื้อตา"
+  },
+  {
+    "id": "oa-163",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "6",
+    "q": "ใย motor ของ CN III ที่ไปกล้ามเนื้อกลอกตาจัดเป็น functional component ใด?",
+    "options": [
+      "SVA",
+      "GSE",
+      "GVA",
+      "GSA"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 6 · General somatic efferent ทำหน้าที่ส่งสัญญาณจาก CNS ไปยังกล้ามเนื้อกลอกตา"
+  },
+  {
+    "id": "oa-164",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "9",
+    "q": "ตามแผนภาพ course ของ CN III เส้นประสาทวิ่งตามส่วนใดของ cavernous sinus?",
+    "options": [
+      "พื้นส่วนกลางเท่านั้น",
+      "ผนังด้านใน",
+      "ผนังด้านข้าง",
+      "ด้านนอกทั้งช่อง"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 9 · CN III วิ่งใน lateral wall ของ cavernous sinus ก่อนเข้า SOF"
+  },
+  {
+    "id": "oa-165",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "11",
+    "q": "กล้ามเนื้อ medial rectus รับใย motor จากแขนงใดของ CN III?",
+    "options": [
+      "Inferior division",
+      "Superior division",
+      "Parasympathetic root",
+      "Short ciliary nerves"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 11 · Medial rectus อยู่ในกลุ่มกล้ามเนื้อที่ inferior division เลี้ยง"
+  },
+  {
+    "id": "oa-166",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "13",
+    "q": "เมื่อ CN III palsy กระทบเส้นใย parasympathetic ที่รูม่านตา ลักษณะใดอาจเกิดขึ้น?",
+    "options": [
+      "Miosis จาก sphincter ทำงานมากขึ้น",
+      "Mydriasis",
+      "รูม่านตาเล็กลงในที่มืด",
+      "รูม่านตาปกติเสมอ"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 13 · เส้นใย parasympathetic ไปยัง sphincter pupillae เสียหน้าที่ ทำให้รูม่านตาขยาย"
+  },
+  {
+    "id": "oa-167",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "14",
+    "q": "CN III palsy แบบ microvascular ในแผนภาพมักมีลักษณะของรูม่านตาอย่างไร?",
+    "options": [
+      "ค่อนข้างคงการทำงานของรูม่านตา",
+      "รูม่านตาหดทั้งสองข้างในทุกราย",
+      "รูม่านตาขยายชัดในทุกราย",
+      "ไม่มี direct light reflex ในตาอีกข้างเสมอ"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 14 · สไลด์ใช้ pupil sparing เป็นเบาะแสของ microvascular pattern"
+  },
+  {
+    "id": "oa-168",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "15, 16",
+    "q": "ใย CN IV มีลักษณะการไขว้ก่อนออกจาก brainstem อย่างไร?",
+    "options": [
+      "ไขว้ที่ optic chiasm",
+      "ไขว้ที่ ciliary ganglion",
+      "ไขว้ไปด้านตรงข้ามก่อนออก",
+      "อยู่ด้านเดิมทั้งหมด"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 15, 16 · Trochlear fibers ไขว้ก่อนโผล่ออกทางด้านหลังของ midbrain"
+  },
+  {
+    "id": "oa-169",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "18",
+    "q": "เมื่อเกิด CN IV palsy ผู้ป่วยมักเห็นภาพซ้อนในระนาบใดตามสไลด์?",
+    "options": [
+      "ไม่มีภาพซ้อน",
+      "เห็นภาพซ้อนเฉพาะตามลำพังข้างเดียวเสมอ",
+      "แนวนอนอย่างเดียว",
+      "แนวตั้ง"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 18 · การอ่อนแรงของ superior oblique ทำให้การจัดแนวตาในระนาบตั้งผิดปกติ"
+  },
+  {
+    "id": "oa-170",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "19",
+    "q": "Abducens nucleus อยู่ในตำแหน่งใดของ brainstem?",
+    "options": [
+      "Dorsal caudal pons",
+      "Rostral midbrain",
+      "Dorsal medulla",
+      "Ventral rostral midbrain"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 19 · สไลด์วาง abducens nucleus ไว้ใน dorsal caudal pons ใกล้แนวกึ่งกลาง"
+  },
+  {
+    "id": "oa-171",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "19, 20",
+    "q": "ทางเดินใยประสาทใดเชื่อมการทำงานของ abducens nucleus กับ oculomotor nucleus เพื่อกลอกตาแนวนอนพร้อมกัน?",
+    "options": [
+      "Optic radiation",
+      "Corticospinal tract",
+      "Medial longitudinal fasciculus",
+      "Medial lemniscus"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 19, 20 · ใย interneuron ผ่าน MLF ไปยัง oculomotor nucleus ฝั่งตรงข้าม"
+  },
+  {
+    "id": "oa-172",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "21",
+    "q": "CN VI ผ่านช่องใดที่ petrous apex ก่อนเข้าสู่ cavernous sinus?",
+    "options": [
+      "Dorello’s canal",
+      "Canal of Schlemm",
+      "Optic canal",
+      "Facial canal"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 21 · Dorello’s canal เป็นจุดอ้างอิงของช่วงทางเดินก่อน cavernous sinus"
+  },
+  {
+    "id": "oa-173",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "22",
+    "q": "เมื่อ lateral rectus อ่อนแรงจาก CN VI palsy แนวตาข้างนั้นมักเบนอย่างไร?",
+    "options": [
+      "เบนขึ้นอย่างเดียว",
+      "เบนเข้า หรือ esotropia",
+      "เบนออก หรือ exotropia",
+      "เบนลงอย่างเดียว"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 22 · แรงดึงจาก medial rectus เด่นขึ้นเมื่อกล้ามเนื้อที่ดึงออกด้านข้างอ่อนแรง"
+  },
+  {
+    "id": "oa-174",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "24",
+    "q": "ตามแผนภาพ CN V แขนงใดผ่าน foramen rotundum?",
+    "options": [
+      "Mandibular division (V3)",
+      "Frontal nerve",
+      "Ophthalmic division (V1)",
+      "Maxillary division (V2)"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 24 · V2 ผ่าน foramen rotundum ขณะที่ V3 ผ่าน foramen ovale"
+  },
+  {
+    "id": "oa-175",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "26",
+    "q": "ใยรับความรู้สึกจากกระจกตาเข้าสู่แขนงหลักใดของ V1 ตามสไลด์?",
+    "options": [
+      "Frontal nerve",
+      "Supraorbital nerve",
+      "Nasociliary nerve",
+      "Lacrimal nerve"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 26 · ใย corneal sensory ผ่าน ciliary nerves ที่เชื่อมกับ nasociliary nerve"
+  },
+  {
+    "id": "oa-176",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "28",
+    "q": "CN VII ออกจากกะโหลกผ่านช่องใดก่อนเข้าสู่บริเวณ parotid gland ตามสไลด์?",
+    "options": [
+      "Optic canal",
+      "Superior orbital fissure",
+      "Foramen rotundum",
+      "Stylomastoid foramen"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 28 · แผนภาพวาง stylomastoid foramen ก่อนการกระจายแขนงในบริเวณ parotid"
+  },
+  {
+    "id": "oa-177",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "29",
+    "q": "ลักษณะใดช่วยแยก facial palsy แบบ LMN จากแบบ UMN ตามภาพสไลด์?",
+    "options": [
+      "ย่นหน้าผากข้างที่อ่อนแรงไม่ได้",
+      "รูม่านตาข้างที่อ่อนแรงขยายเสมอ",
+      "กลอกตาออกไม่ได้เป็นอาการหลัก",
+      "หน้าผากข้างที่อ่อนแรงยังย่นได้ชัด"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 29 · แบบ LMN กระทบกล้ามเนื้อใบหน้าส่วนบนด้วย ต่างจาก forehead sparing ในแบบ UMN"
+  },
+  {
+    "id": "oa-178",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "30",
+    "q": "เส้นใย parasympathetic ที่ไปต่อมน้ำตา synapse ที่ ganglion ใด?",
+    "options": [
+      "Superior cervical ganglion",
+      "Trigeminal ganglion",
+      "Ciliary ganglion",
+      "Pterygopalatine ganglion"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 30 · ทาง CN VII ไป lacrimal gland มีจุด synapse ที่ pterygopalatine ganglion"
+  },
+  {
+    "id": "oa-179",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "31",
+    "q": "ศูนย์ใดใน midbrain รับสัญญาณ afferent ของ pupillary light reflex ก่อนส่งต่อไปควบคุมการหดของรูม่านตา?",
+    "options": [
+      "Superior salivatory nucleus",
+      "Pretectal nucleus",
+      "Abducens nucleus",
+      "Caudal central nucleus"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 31 · สัญญาณจากจอตาผ่าน optic pathway ไปยัง pretectal nucleus"
+  },
+  {
+    "id": "oa-180",
+    "chapter": "Cranial Nerves",
+    "topic": "Cranial Nerves",
+    "page": "32, 33",
+    "q": "การหดตัวของ Müller’s muscle จาก sympathetic innervation ส่งผลอย่างไรตามสไลด์?",
+    "options": [
+      "เพิ่มความโค้งของเลนส์",
+      "ทำให้เปลือกตาปิดแน่น",
+      "ช่วยยกเปลือกตาบนเล็กน้อย",
+      "ทำให้รูม่านตาหด"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Cranial Nerves · หน้า PDF 32, 33 · Müller’s muscle หรือ superior tarsal muscle ช่วยพยุงเปลือกตาบน"
+  },
+  {
+    "id": "oa-181",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "3",
+    "q": "Ophthalmic artery แยกมาจากหลอดเลือดต้นทางใด?",
+    "options": [
+      "External carotid artery",
+      "Basilar artery",
+      "Internal carotid artery",
+      "Vertebral artery"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 3 · สไลด์ระบุว่า ophthalmic artery มีต้นกำเนิดจาก internal carotid artery"
+  },
+  {
+    "id": "oa-182",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "3",
+    "q": "ใกล้ optic canal หลอดเลือด ophthalmic artery อยู่ด้านใดของ optic nerve ก่อนวิ่งข้ามเส้นประสาท?",
+    "options": [
+      "Inferolateral",
+      "Inferomedial",
+      "Superomedial",
+      "Superolateral"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 3 · หลอดเลือดเข้าทาง optic canal โดยอยู่ด้านล่างและด้านข้างของเส้นประสาท"
+  },
+  {
+    "id": "oa-183",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "6",
+    "q": "ตามลำดับแขนงในสไลด์ หลอดเลือดใดเป็นแขนงแรกของ ophthalmic artery?",
+    "options": [
+      "Anterior ethmoidal artery",
+      "Supraorbital artery",
+      "Central retinal artery",
+      "Lacrimal artery"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 6 · Central retinal artery แยกจาก ophthalmic artery ใกล้ optic canal"
+  },
+  {
+    "id": "oa-184",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "6",
+    "q": "Central retinal artery ทะลุโครงสร้างใดเมื่อเข้าสู่ลูกตา?",
+    "options": [
+      "Corneal limbus",
+      "Lamina cribrosa",
+      "Ora serrata",
+      "Scleral spur"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 6 · หลอดเลือดเข้าสู่ลูกตาผ่าน lamina cribrosa ที่ขั้วประสาทตา"
+  },
+  {
+    "id": "oa-185",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "8",
+    "q": "หลอดเลือดใดวิ่งคู่กับ lacrimal nerve ตามขอบบนของ lateral rectus?",
+    "options": [
+      "Medial palpebral artery",
+      "Posterior ethmoidal artery",
+      "Lacrimal artery",
+      "Dorsal nasal artery"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 8 · Lacrimal artery วิ่งไปด้านหน้าตามขอบบนของ lateral rectus พร้อม lacrimal nerve"
+  },
+  {
+    "id": "oa-186",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "10, 16",
+    "q": "Anterior ciliary arteries แยกจากแขนงใดของ ophthalmic artery?",
+    "options": [
+      "Medial palpebral branches",
+      "Supratrochlear branches",
+      "Ethmoidal branches",
+      "Muscular branches ที่ไป rectus muscles"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 10, 16 · แขนง muscular ที่ไปกล้ามเนื้อ rectus ให้แขนง anterior ciliary arteries"
+  },
+  {
+    "id": "oa-187",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "14",
+    "q": "หลอดเลือดใดสร้างวง anastomosis ที่เรียกว่า circle of Zinn–Haller รอบ optic disc?",
+    "options": [
+      "Short posterior ciliary arteries",
+      "Long posterior ciliary arteries",
+      "Lateral palpebral arteries",
+      "Anterior ethmoidal arteries"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 14 · แขนงเล็กของ short posterior ciliary arteries เชื่อมกันเป็นวงรอบ optic disc"
+  },
+  {
+    "id": "oa-188",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "16",
+    "q": "Rectus muscle ใดได้รับ anterior ciliary artery เพียงหนึ่งเส้นตามสไลด์?",
+    "options": [
+      "Inferior rectus",
+      "Medial rectus",
+      "Lateral rectus",
+      "Superior rectus"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 16 · กล้ามเนื้อ rectus อื่นมีสองเส้น ส่วน lateral rectus มีหนึ่งเส้น"
+  },
+  {
+    "id": "oa-189",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "19",
+    "q": "Supraorbital artery ออกจากเบ้าตาผ่านช่องใด?",
+    "options": [
+      "Infraorbital foramen",
+      "Optic canal",
+      "Inferior orbital fissure",
+      "Supraorbital notch หรือ foramen"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 19 · หลอดเลือดออกผ่านขอบเบ้าตาบนไปเลี้ยงหน้าผากและหนังศีรษะ"
+  },
+  {
+    "id": "oa-190",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "22",
+    "q": "หลอดเลือดใดผ่าน cribriform plate เพื่อเข้าสู่ anterior cranial fossa ตามสไลด์?",
+    "options": [
+      "Anterior ethmoidal artery",
+      "Posterior ethmoidal artery",
+      "Medial palpebral artery",
+      "Supratrochlear artery"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 22 · Anterior ethmoidal artery ผ่าน anterior ethmoidal canal แล้วเข้าสู่ anterior cranial fossa ผ่าน cribriform plate"
+  },
+  {
+    "id": "oa-191",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "24",
+    "q": "Marginal และ peripheral arterial arches ของเปลือกตาวิ่งอยู่ระหว่างโครงสร้างใด?",
+    "options": [
+      "Levator กับ superior rectus",
+      "Iris กับ anterior lens capsule",
+      "Conjunctiva กับ corneal epithelium",
+      "Orbicularis oculi กับ tarsal plate"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 24 · สไลด์ระบุว่า arches จาก medial palpebral arteries วางระหว่าง orbicularis oculi และ tarsal plates"
+  },
+  {
+    "id": "oa-192",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "26",
+    "q": "แขนงปลายใดของ ophthalmic artery ออกจากเบ้าตาเหนือ trochlea?",
+    "options": [
+      "Dorsal nasal artery",
+      "Supratrochlear artery",
+      "Lacrimal artery",
+      "Central retinal artery"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 26 · Supratrochlear artery ทะลุ orbital septum เหนือ trochlea แล้วไปหน้าผาก"
+  },
+  {
+    "id": "oa-193",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "27",
+    "q": "แขนงปลายใดผ่านเหนือ medial palpebral ligament แล้วลงไปตามด้านข้างจมูก?",
+    "options": [
+      "Lacrimal artery",
+      "Supraorbital artery",
+      "Anterior ciliary artery",
+      "Dorsal nasal artery"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 27 · แนวทางเดินนี้เป็นลักษณะของ dorsal nasal artery"
+  },
+  {
+    "id": "oa-194",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "29",
+    "q": "ลักษณะใดพบในหลอดเลือดดำของเบ้าตาตามสไลด์?",
+    "options": [
+      "มีลิ้นเฉพาะที่ orbital apex",
+      "ไม่มีลิ้นและเชื่อมต่อกันได้มาก",
+      "ระบายผ่าน lymphatic vessels ก่อนเสมอ",
+      "มีลิ้นทุกแขนงและแยกจากกัน"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 29 · Orbital veins ไม่มีลิ้นและมี anastomosis ระหว่างกัน"
+  },
+  {
+    "id": "oa-195",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "30",
+    "q": "Superior ophthalmic vein ออกจากเบ้าตาผ่านส่วนใด?",
+    "options": [
+      "ส่วนบนของ superior orbital fissure",
+      "Inferior orbital fissure",
+      "Anterior ethmoidal canal",
+      "Optic canal"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 30 · หลอดเลือดดำออกผ่านส่วนบนของ superior orbital fissure ไปยัง cavernous sinus"
+  },
+  {
+    "id": "oa-196",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "32",
+    "q": "Inferior ophthalmic vein ติดต่อกับ pterygoid venous plexus ผ่านช่องใด?",
+    "options": [
+      "Superior orbital fissure",
+      "Inferior orbital fissure",
+      "Optic canal",
+      "Supraorbital notch"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 32 · Inferior orbital fissure เป็นทางติดต่อกับ pterygoid venous plexus"
+  },
+  {
+    "id": "oa-197",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "34",
+    "q": "Central retinal vein สามารถระบายเข้าสู่หลอดเลือดดำใดก่อนถึง cavernous sinus?",
+    "options": [
+      "External jugular vein",
+      "Infraorbital vein",
+      "Superior ophthalmic vein",
+      "Superficial temporal vein"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 34 · Central retinal vein ระบายสู่ cavernous sinus โดยตรงหรือผ่าน superior ophthalmic vein"
+  },
+  {
+    "id": "oa-198",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "35",
+    "q": "Lateral palpebral arteries มีต้นกำเนิดจากหลอดเลือดใด?",
+    "options": [
+      "Dorsal nasal artery",
+      "Lacrimal artery",
+      "Anterior ethmoidal artery",
+      "Long posterior ciliary artery"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 35 · Lacrimal artery ให้ lateral palpebral arteries ที่มาเชื่อมกับ medial palpebral arteries"
+  },
+  {
+    "id": "oa-199",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "43",
+    "q": "หลอดเลือดใดเชื่อมกับ long posterior ciliary arteries เพื่อสร้าง major arterial circle ของ iris?",
+    "options": [
+      "Central retinal arteries",
+      "Posterior ethmoidal arteries",
+      "Short posterior ciliary arteries",
+      "Anterior ciliary arteries"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 43 · หลอดเลือดสองกลุ่มนี้เชื่อมกันใน stroma ของ ciliary body"
+  },
+  {
+    "id": "oa-200",
+    "chapter": "Blood Supply",
+    "topic": "Blood Supply",
+    "page": "45",
+    "q": "Vortex veins กลุ่มบนระบายเข้าสู่หลอดเลือดดำใดตามสไลด์?",
+    "options": [
+      "Superior ophthalmic vein",
+      "Central retinal vein",
+      "Inferior ophthalmic vein",
+      "Angular vein"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Blood Supply · หน้า PDF 45 · กลุ่มบนเข้าสู่ superior ophthalmic vein ส่วนกลุ่มล่างเข้าสู่ inferior ophthalmic vein"
+  },
+  {
+    "id": "oa-201",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "2",
+    "q": "Optic nerve เริ่มที่ optic disc แล้วสิ้นสุดในเชิงกายวิภาคที่ตำแหน่งใด?",
+    "options": [
+      "Visual cortex",
+      "Lateral geniculate nucleus",
+      "Optic chiasm",
+      "Superior colliculus"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 2 · Optic nerve มีขอบเขตจาก optic disc ถึง optic chiasm"
+  },
+  {
+    "id": "oa-202",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "5",
+    "q": "Prelaminar region ของ optic nerve head อยู่ระดับเนื้อเยื่อใดตามภาพสไลด์?",
+    "options": [
+      "Choroid",
+      "Vitreous cortex",
+      "Sclera",
+      "Cornea"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 5 · แผนภาพระบุว่า prelaminar region อยู่ระดับ choroid"
+  },
+  {
+    "id": "oa-203",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "5",
+    "q": "Lamina cribrosa ของ optic nerve head อยู่ในชั้นใดของผนังลูกตา?",
+    "options": [
+      "Sclera",
+      "Retina",
+      "Choroid",
+      "Iris"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 5 · แผนภาพจับคู่ lamina cribrosa กับ sclera"
+  },
+  {
+    "id": "oa-204",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "6",
+    "q": "Neuroretinal rim คือเนื้อเยื่อที่อยู่ระหว่างขอบใด?",
+    "options": [
+      "ขอบ cup กับขอบ optic disc",
+      "ขอบ sclera กับขอบ cornea",
+      "ขอบ foveola กับขอบ fovea",
+      "ขอบ optic disc กับขอบ macula"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 6 · Rim คือเนื้อเยื่อประสาทระหว่างขอบ cup และขอบ disc"
+  },
+  {
+    "id": "oa-205",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "7",
+    "q": "ปลายด้านหลังของ intraorbital optic nerve ใกล้ optic foramen ถูกล้อมชิดด้วยอะไร?",
+    "options": [
+      "Ring of Soemmering",
+      "Annulus of Zinn",
+      "Circle of Zinn–Haller",
+      "Canal of Schlemm"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 7 · Annulus of Zinn ล้อม optic nerve บริเวณด้านหลังใกล้ optic foramen"
+  },
+  {
+    "id": "oa-206",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "7",
+    "q": "กล้ามเนื้อใดมีเส้นใยบางส่วนติดกับปลอก optic nerve ใกล้ optic foramen ตามสไลด์?",
+    "options": [
+      "Inferior oblique",
+      "Lateral rectus",
+      "Superior rectus",
+      "Orbicularis oculi"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 7 · สไลด์เชื่อม superior rectus กับปลอกประสาทตาและอาการปวดเวลากลอกตา"
+  },
+  {
+    "id": "oa-207",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "9",
+    "q": "โครงสร้างใดอยู่ด้านล่างของ intracranial part ของ optic nerve ตามสไลด์?",
+    "options": [
+      "Sphenoidal sinus ภายในเบ้าตา",
+      "Cavernous sinus",
+      "Ciliary ganglion",
+      "Lacrimal sac"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 9 · Intracranial part วางเหนือ cavernous sinus"
+  },
+  {
+    "id": "oa-208",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "9",
+    "q": "เส้นประสาทตาสองข้างมาบรรจบกันเหนือโครงสร้างใด?",
+    "options": [
+      "Diaphragma sellae",
+      "Orbital septum",
+      "Trochlea",
+      "Cribriform plate"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 9 · Optic chiasm ก่อตัวเหนือ diaphragma sellae"
+  },
+  {
+    "id": "oa-209",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "13",
+    "q": "ในการฉายไฟเข้าตาข้างหนึ่งในคนปกติ รูม่านตาของตาอีกข้างจะเป็นอย่างไร?",
+    "options": [
+      "หดเล็กลง",
+      "หดเฉพาะเมื่อปิดไฟ",
+      "ขยายใหญ่ขึ้น",
+      "คงขนาดเดิม"
+    ],
+    "answer": 0,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 13 · การหดในตาอีกข้างคือ consensual light reflex"
+  },
+  {
+    "id": "oa-210",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "13",
+    "q": "ขณะสลับไฟจากตาปกติไปตาที่มี afferent defect รูม่านตาทั้งสองหดเทียบกับตอนฉายตาปกติอย่างไร?",
+    "options": [
+      "หดเท่าเดิมทั้งสองข้าง",
+      "หดมากขึ้นทั้งสองข้าง",
+      "หดมากขึ้นเฉพาะตาผิดปกติ",
+      "หดน้อยลงหรือไม่หด"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 13 · ตาที่มีความผิดปกติส่งสัญญาณ afferent ลดลง ทำให้การหดของรูม่านตาทั้งสองน้อยลง"
+  },
+  {
+    "id": "oa-211",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "17",
+    "q": "ในต้อหิน เมื่อเส้นใยประสาทที่ optic disc ถูกทำลาย ขนาด cup มีแนวโน้มเปลี่ยนอย่างไร?",
+    "options": [
+      "คงเดิมเสมอ",
+      "เล็กลง",
+      "เปลี่ยนเป็น macula",
+      "ใหญ่ขึ้น"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 17 · การสูญเสียเนื้อเยื่อเส้นใยประสาททำให้เห็น cupping มากขึ้น"
+  },
+  {
+    "id": "oa-212",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "21",
+    "q": "โรคใดถูกยกเป็นตัวอย่างความสัมพันธ์กับ optic neuritis ในสไลด์?",
+    "options": [
+      "Keratoconus",
+      "Presbyopia",
+      "Retinal detachment",
+      "Multiple sclerosis"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 21 · Multiple sclerosis อยู่ในรายการสาเหตุหรือภาวะที่เกี่ยวข้อง"
+  },
+  {
+    "id": "oa-213",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "22, 26",
+    "q": "อาการใดช่วยแยก optic neuritis ตามตัวอย่างในสไลด์จาก AION ที่มักไม่ปวด?",
+    "options": [
+      "เห็นภาพซ้อนเฉพาะมองใกล้",
+      "ปวดตาเวลากลอกตา",
+      "หนังตากระตุก",
+      "คันขอบเปลือกตา"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 22, 26 · ตัวอย่าง optic neuritis มีอาการปวดเวลากลอกตา ส่วน AION ในสไลด์ระบุว่ามักไม่ปวด"
+  },
+  {
+    "id": "oa-214",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "24",
+    "q": "ภาวะ papilledema ในสไลด์เกิดจากกลไกใด?",
+    "options": [
+      "เลนส์เสื่อมตามอายุ",
+      "แรงดันใน anterior chamber ลดลง",
+      "กระจกตาบางลง",
+      "ความดันในกะโหลกศีรษะสูงขึ้น"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 24 · คำว่า papilledema ใช้กับ optic disc edema จากความดันในกะโหลกสูง"
+  },
+  {
+    "id": "oa-215",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "24",
+    "q": "Papilledema มักมีความผิดปกติใดของลานสายตาในช่วงที่ visual acuity ยังดีตามสไลด์?",
+    "options": [
+      "ลานสายตาหายทั้งหมดทันที",
+      "Homonymous hemianopia เสมอ",
+      "Enlarged blind spot",
+      "Bitemporal hemianopia เสมอ"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 24 · สไลด์ระบุว่า VA อาจปกติร่วมกับ blind spot ที่กว้างขึ้น"
+  },
+  {
+    "id": "oa-216",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "28",
+    "q": "ผู้สูงอายุที่มี AION ร่วมกับไข้ ปวดศีรษะ และน้ำหนักลด ทำให้นึกถึงกลไกใดตามสไลด์?",
+    "options": [
+      "การอักเสบของ lacrimal gland",
+      "การขุ่นของ posterior capsule",
+      "Giant cell arteritis",
+      "ภาวะ vitreous liquefaction"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 28 · อาการระบบร่วมกับการสูญเสียการมองเห็นชี้ให้คิดถึง temporal arteritis หรือ giant cell arteritis"
+  },
+  {
+    "id": "oa-217",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "30",
+    "q": "ยาชนิดใดอยู่ในรายชื่อสาเหตุ toxic optic neuropathy ในสไลด์?",
+    "options": [
+      "Hyaluronan",
+      "Ethambutol",
+      "Artificial tears",
+      "Lidocaine eye gel"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 30 · Ethambutol เป็นหนึ่งในยาที่สไลด์ระบุว่าสัมพันธ์กับ optic neuropathy"
+  },
+  {
+    "id": "oa-218",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "31",
+    "q": "เด็กที่ตามัวและตาโปนจากเนื้องอกปฐมภูมิของ optic nerve ตรงกับตัวอย่างใดในสไลด์?",
+    "options": [
+      "Optic nerve sheath meningioma",
+      "Choroidal detachment",
+      "Posterior subcapsular cataract",
+      "Optic nerve glioma"
+    ],
+    "answer": 3,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 31 · Optic nerve glioma เป็นตัวอย่างเนื้องอกของ optic nerve ที่มักพบในวัยเด็ก"
+  },
+  {
+    "id": "oa-219",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "33",
+    "q": "ผู้ใหญ่ที่ตามัวช้า ๆ โดยไม่ปวดตาและมีรอยโรคในกลุ่มเนื้องอกของ optic nerve ตรงกับตัวอย่างใดในสไลด์?",
+    "options": [
+      "Acute traumatic optic neuropathy",
+      "Optic nerve sheath meningioma",
+      "Acute optic neuritis",
+      "Papilledema จากความดันสมองสูง"
+    ],
+    "answer": 1,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 33 · สไลด์อธิบาย meningioma ว่าพบในผู้ใหญ่และตามัวอย่างช้า ๆ โดยไม่ปวด"
+  },
+  {
+    "id": "oa-220",
+    "chapter": "Optic Nerve",
+    "topic": "Optic Nerve",
+    "page": "35",
+    "q": "หลังเส้นประสาทตาเสียหาย optic disc pallor มักเห็นหลังผ่านไปประมาณเท่าใดตามสไลด์?",
+    "options": [
+      "2–3 ชั่วโมง",
+      "ทันทีในไม่กี่วินาที",
+      "4–6 สัปดาห์",
+      "มากกว่า 5 ปีเสมอ"
+    ],
+    "answer": 2,
+    "why": "อ้างอิง: Optic Nerve · หน้า PDF 35 · ความซีดของ optic disc จาก atrophy มักใช้เวลาหลายสัปดาห์จึงเห็นชัด"
+  }
+]
