@@ -1,81 +1,80 @@
-LongSob by Pae2m
-ผู้ดูแล เลือกวิชา ข้อมูลผู้สมัคร หน้าหลัก ออกจากโปรไฟล์
-หากปุ่มไม่ตอบสนอง
-ตัวอย่างไฟล์ HTML บางแอปไม่รองรับ JavaScript กรุณาเปิดไฟล์ในเบราว์เซอร์หรือเผยแพร่ผ่านเว็บโฮสต์เพื่อใช้งานระบบสอบ
-เข้าใช้งาน LongSob
-เข้าสู่ระบบ สมัครใหม่
-รหัสนักศึกษา 10 หลัก รหัสผ่าน 4 หลัก
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5f0ff"><title>LongSob by Pae2m</title><link rel="icon" href="/icons/favicon.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="/icons/brand.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><main><header><div><div class="brand"><img class="brand-icon" src="/icons/brand.png" alt="" width="32" height="32"><span>LongSob by Pae2m</span></div></div><div class="flex hide" id="profileControls">
+<span id="profileName" class="muted"></span>
+<span id="adminBadge" class="tag hide">ผู้ดูแล</span>
+<button id="subjectsBtn" class="quiet">เลือกวิชา</button>
+<button id="studentsNav" class="quiet hide" type="button">ข้อมูลผู้สมัคร</button>
+<button id="homeBtn" class="quiet">หน้าหลัก</button>
+<button id="signOut" class="quiet">ออกจากโปรไฟล์</button>
+</div></header><div id="jsNotice" class="panel" role="status"><b>หากปุ่มไม่ตอบสนอง</b><p>ตัวอย่างไฟล์ HTML บางแอปไม่รองรับ JavaScript กรุณาเปิดไฟล์ในเบราว์เซอร์หรือเผยแพร่ผ่านเว็บโฮสต์เพื่อใช้งานระบบสอบ</p></div><section id="login" class="panel profile-form" aria-labelledby="loginTitle">
+<div class="login-heading">
+  <img class="login-icon" src="/icons/brand.png" alt="" width="56" height="56">
+  <h1 id="loginTitle">เข้าใช้งาน LongSob</h1>
+</div>
+<div class="profile-menu" aria-label="ตัวเลือกบัญชี">
+  <button id="loginMode" type="button" aria-pressed="true">เข้าสู่ระบบ</button>
+  <button id="registerMode" type="button" aria-pressed="false">สมัครใหม่</button>
+</div>
+<form id="profileForm">
+  <div id="nicknameField" hidden>
+    <label for="nickname">ชื่อเล่น</label>
+    <input id="nickname" autocomplete="nickname" maxlength="40" required disabled>
+  </div>
+  <label for="studentId">รหัสนักศึกษา 10 หลัก</label>
+  <input id="studentId" type="text" inputmode="numeric" autocomplete="username" pattern="[0-9]{10}" data-digit-limit="10" placeholder="6708700001" required>
+  <label for="pin">รหัสผ่าน 4 หลัก</label>
+  <input id="pin" type="password" inputmode="numeric" autocomplete="current-password" pattern="[0-9]{4}" data-digit-limit="4" required>
+  <p id="profileError" role="alert"></p>
+  <button class="primary wide" id="signIn" type="submit" disabled>เข้าสู่ระบบ</button>
+</form>
+<p class="muted">ใช้รหัสนักศึกษาและ PIN เดียวกันบน Chrome, Safari หรือ Instagram บัญชีผู้เรียนเดิมถูกรีเซ็ตแล้ว กรุณาสมัครใหม่ครั้งแรก</p>
+</section>
+<section id="subjects" class="hide">
+  <div class="panel hero">
+    <h1>เลือกวิชา</h1>
+    <div id="subjectList" class="subject-list"></div>
+    <p id="cloudStatus" role="status"></p>
+  </div>
+  <div class="panel">
+    <details id="subjectImport">
+      <summary>เพิ่มวิชาหรือนำเข้าข้อสอบ</summary>
+      <form id="subjectForm" class="subject-form">
+        <label for="subjectName">ชื่อวิชา</label>
+        <input id="subjectName" maxlength="80" required>
+        <label for="subjectRows">ข้อสอบจากตาราง</label>
+        <p id="importHelp">คัดลอกจาก Excel หรือ Google Sheets มาวางโดยไม่รวมหัวตาราง ใส่หนึ่งข้อในแต่ละแถว เรียงคอลัมน์เป็น คำถาม, ตัวเลือก A, B, C, D, เฉลย (A–D) และคำอธิบาย (ถ้ามี) หากต้องการแยกหัวข้อ ให้ใส่ “บท: ชื่อหัวข้อ” ในคอลัมน์คำอธิบาย ใช้ชื่อวิชาเดิมเพื่อเพิ่มข้อสอบในวิชานั้น</p>
+        <textarea id="subjectRows" rows="6" aria-describedby="importHelp" required></textarea>
+        <button class="quiet" id="copyExample" type="button">ใส่ตัวอย่างในช่อง</button>
+        <button class="primary wide" type="submit">บันทึกวิชาและข้อสอบ</button>
+      </form>
+    </details>
+    <p id="subjectMessage" role="status"></p>
+  </div>
+  <div class="panel hide" id="adminPanel">
+    <h2>จัดการวิชาและคลังข้อสอบของฉัน</h2>
+    <p class="muted">วิชาที่นำเข้าจะซิงก์ระหว่างเบราว์เซอร์ของบัญชีคุณ</p>
+    <div id="adminSubjects" class="subject-list"></div>
+  </div>
+</section>
+<section id="students" class="hide" aria-labelledby="studentsTitle">
+  <div class="panel">
+    <div class="flex between">
+      <h1 id="studentsTitle" tabindex="-1">ข้อมูลผู้สมัคร</h1>
+      <button id="loadStudents" type="button">อัปเดตรายชื่อและคะแนน</button>
+    </div>
+    <p id="studentMessage" role="status"></p>
+    <div id="studentList"></div>
+    <button id="nextStudents" class="hide" type="button">ดูรายชื่อเพิ่มเติม</button>
+  </div>
+</section>
+<section id="home" class="hide"><div class="panel hero"><h1 id="subjectTitle">Pathology</h1></div><div class="stats"><div class="stat"><strong id="total">623</strong><span>ข้อสอบทั้งหมด</span></div><div class="stat"><strong id="best">–</strong><span>คะแนนสูงสุด</span></div><div class="stat"><strong id="wrongCount">0</strong><span>ข้อที่รอทบทวน</span></div></div><div class="panel hide" id="resumePanel"><h2>รอบที่ทำค้างไว้</h2><p id="resumeDetail"></p><button class="primary wide" id="resumeQuiz">ทำต่อจากข้อเดิม</button></div><div class="panel hide" id="topicPanel">
+  <div class="flex between">
+    <h2>เลือกหัวข้อ</h2>
+    <div class="flex">
+      <button id="allTopics" type="button">เลือกทั้งหมด</button>
+      <button id="noTopics" type="button">ยกเลิกทั้งหมด</button>
+    </div>
+  </div>
+  <p id="topicSummary" class="selection-summary" aria-live="polite"></p>
+  <div id="topicChoices" class="chapters"></div>
+</div><div class="panel" id="chapterPanel"><div class="flex between"><h2>เลือกบทเรียน</h2><div class="flex"><button id="all">เลือกทั้งหมด</button><button id="none">ยกเลิกทั้งหมด</button></div></div><p class="muted">แตะปุ่มชื่อบทเพื่อเลือกหรือยกเลิก เลือกได้หลายบทพร้อมกัน</p><div id="chapterSummary" class="selection-summary" aria-live="polite">เลือก 8 จาก 8 บท</div><div id="chapters" class="chapters"><label class="chapter"><input type="checkbox" data-chapter="fungal" checked><span class="chapter-copy"><span class="chapter-num">บท 08 · เชื้อรา</span><b>Fungal infection</b><small class="chapter-count">28 ข้อระดับกลาง · รวม 59 ข้อ</small></span></label><label class="chapter"><input type="checkbox" data-chapter="viral" checked><span class="chapter-copy"><span class="chapter-num">บท 09 · ไวรัส</span><b>Viral infection</b><small class="chapter-count">30 ข้อระดับกลาง · รวม 62 ข้อ</small></span></label><label class="chapter"><input type="checkbox" data-chapter="parasite" checked><span class="chapter-copy"><span class="chapter-num">บท 10 · ปรสิต</span><b>Parasitic infection</b><small class="chapter-count">36 ข้อระดับกลาง · รวม 75 ข้อ</small></span></label><label class="chapter"><input type="checkbox" data-chapter="nutrition" checked><span class="chapter-copy"><span class="chapter-num">บท 11 · โภชนาการ</span><b>Nutritional Pathology</b><small class="chapter-count">37 ข้อระดับกลาง · รวม 85 ข้อ</small></span></label><label class="chapter"><input type="checkbox" data-chapter="environment" checked><span class="chapter-copy"><span class="chapter-num">บท 12 · สิ่งแวดล้อม</span><b>Environmental Pathology</b><small class="chapter-count">35 ข้อระดับกลาง · รวม 74 ข้อ</small></span></label><label class="chapter"><input type="checkbox" data-chapter="growth" checked><span class="chapter-copy"><span class="chapter-num">บท 13 · การเจริญผิดปกติ</span><b>Abnormal Growth</b><small class="chapter-count">25 ข้อระดับกลาง · รวม 52 ข้อ</small></span></label><label class="chapter"><input type="checkbox" data-chapter="neoplasia" checked><span class="chapter-copy"><span class="chapter-num">บท 14 · เนื้องอก</span><b>Neoplasia</b><small class="chapter-count">33 ข้อระดับกลาง · รวม 70 ข้อ</small></span></label><label class="chapter"><input type="checkbox" data-chapter="genetic" checked><span class="chapter-copy"><span class="chapter-num">บท 15 · พันธุกรรมและการวินิจฉัยระดับโมเลกุล</span><b>Genetic Disease &amp; Molecular Diagnosis</b><small class="chapter-count">67 ข้อระดับกลาง · รวม 146 ข้อ</small></span></label></div><p id="chapterEmpty" class="hide" role="status">ยังไม่ได้เลือกบทเรียน กรุณาเลือกอย่างน้อย 1 บท</p></div><div class="panel"><h2>ตั้งค่าการสอบ</h2><div id="difficultyPanel"><label for="difficulty">ระดับความยาก</label><select id="difficulty"><option value="easy">ง่าย · จำคำศัพท์และความรู้พื้นฐาน</option><option value="medium" selected>กลาง · แนะนำ ★ เชื่อมโยงและเปรียบเทียบ</option><option value="hard">ยาก · วิเคราะห์กลไกและกรณีศึกษา</option><option value="all">รวมทุกระดับ</option></select><div id="levelHint" class="levelhint"></div></div><label for="amount">จำนวนข้อ</label><select id="amount"><option value="10">10 ข้อ</option><option value="20">20 ข้อ</option><option value="30">30 ข้อ</option><option value="50">50 ข้อ</option><option value="100">100 ข้อ</option><option value="all">ทุกข้อที่เลือก</option><option value="custom">กำหนดเอง</option></select><input id="customAmount" class="hide" type="number" min="1" max="9999" value="40" inputmode="numeric" aria-label="จำนวนข้อที่กำหนดเอง"><div class="muted" id="available"></div><button class="primary wide" id="start" disabled>เริ่มทำข้อสอบ</button><button class="wide" id="wrongStart" disabled>ทบทวนข้อผิดในบทและระดับที่เลือก</button><div id="notice" role="status"></div></div><div class="panel" id="imageQuizPanel"><h2>จับคู่ภาพกับชื่อโรค</h2><p>ดูภาพจากสไลด์ทั้ง 40 ข้อ แล้วเลือกชื่อโรคที่ตรงกับภาพ</p><button class="primary wide" id="imageQuizStart" disabled>เริ่มจับคู่ภาพ</button></div><div class="panel"><h2>ประวัติการสอบ</h2><div id="history"></div><button id="reset" class="quiet">ล้างประวัติและคะแนน</button></div></section><section id="quiz" class="hide"><div class="panel"><div class="flex between"><span id="topic" class="tag"></span><span class="muted" id="progressText"></span></div><div class="bar" role="progressbar" aria-label="ความคืบหน้า" aria-valuemin="0" aria-valuemax="100"><i id="progress"></i></div><h2 id="question"></h2><div id="questionImage"></div><p class="muted" id="quizStorageNotice" role="status"></p><div id="choices"></div><div id="feedback" class="feedback hide" role="status"></div><button id="next" class="primary wide" disabled>ข้อต่อไป</button></div></section><section id="result" class="hide"><div class="panel hero"><div class="eyebrow">SESSION COMPLETE</div><h1>ผลการสอบ</h1><div id="score" class="score"></div><p id="scoreDetail"></p></div><div class="panel" id="pathologyResults"><h2>คะแนนแยกตามบท</h2><div id="breakdown"></div><h2 style="margin-top:20px">คะแนนแยกตามระดับ</h2><div id="levelBreakdown"></div></div><div class="panel hide" id="topicResults"><h2>คะแนนแยกตามหัวข้อ</h2><div id="topicBreakdown"></div></div><div class="panel"><h2>ทบทวนข้อที่ตอบผิด</h2><div id="review"></div><button class="wide" id="retryWrong">ทำซ้ำเฉพาะข้อผิดรอบนี้</button><button class="primary wide" id="retry">เริ่มสอบใหม่</button><button class="wide" id="returnHome">กลับหน้าหลัก</button></div></section><footer><details id="pathologySources" class="hide"><summary>แหล่งที่มาของคลังข้อสอบ</summary><div id="sources"></div><p>คลังใหม่จาก PDF ล่าสุดเท่านั้น ระดับง่าย/กลางฝึกประเด็นหลักร่วมกันในรูปแบบต่างกัน ระดับยากเป็นโจทย์ประยุกต์จากสไลด์ ภาพประกอบจะแสดงหลังตอบเพื่อไม่ให้เห็นเฉลยก่อน</p></details>LongSob by Pae2m · ซิงก์บัญชี วิชา และประวัติข้อสอบข้ามเบราว์เซอร์</footer></main><script src="longsob-topics.js"></script></body></html>
 
-เข้าสู่ระบบ
-ใช้รหัสนักศึกษาและ PIN เดียวกันบน Chrome, Safari หรือ Instagram บัญชีผู้เรียนเดิมถูกรีเซ็ตแล้ว กรุณาสมัครใหม่ครั้งแรก
-เลือกวิชา
-
-
-เพิ่มวิชาหรือนำเข้าข้อสอบ
-ชื่อวิชา ข้อสอบจากตาราง
-คัดลอกจาก Excel หรือ Google Sheets มาวางโดยไม่รวมหัวตาราง ใส่หนึ่งข้อในแต่ละแถว เรียงคอลัมน์เป็น คำถาม, ตัวเลือก A, B, C, D, เฉลย (A–D) และคำอธิบาย (ถ้ามี) หากต้องการแยกหัวข้อ ให้ใส่ “บท: ชื่อหัวข้อ” ในคอลัมน์คำอธิบาย ใช้ชื่อวิชาเดิมเพื่อเพิ่มข้อสอบในวิชานั้น
-ใส่ตัวอย่างในช่อง บันทึกวิชาและข้อสอบ
-
-จัดการวิชาและคลังข้อสอบของฉัน
-วิชาที่นำเข้าจะซิงก์ระหว่างเบราว์เซอร์ของบัญชีคุณ
-
-ข้อมูลผู้สมัคร
-อัปเดตรายชื่อและคะแนน
-
-
-ดูรายชื่อเพิ่มเติม
-Pathology
-623ข้อสอบทั้งหมด
-–คะแนนสูงสุด
-0ข้อที่รอทบทวน
-รอบที่ทำค้างไว้
-
-ทำต่อจากข้อเดิม
-เลือกหัวข้อ
-เลือกทั้งหมด ยกเลิกทั้งหมด
-
-
-เลือกบทเรียน
-เลือกทั้งหมดยกเลิกทั้งหมด
-แตะปุ่มชื่อบทเพื่อเลือกหรือยกเลิก เลือกได้หลายบทพร้อมกัน
-เลือก 8 จาก 8 บท
-บท 08 · เชื้อราFungal infection28 ข้อระดับกลาง · รวม 59 ข้อบท 09 · ไวรัสViral infection30 ข้อระดับกลาง · รวม 62 ข้อบท 10 · ปรสิตParasitic infection36 ข้อระดับกลาง · รวม 75 ข้อบท 11 · โภชนาการNutritional Pathology37 ข้อระดับกลาง · รวม 85 ข้อบท 12 · สิ่งแวดล้อมEnvironmental Pathology35 ข้อระดับกลาง · รวม 74 ข้อบท 13 · การเจริญผิดปกติAbnormal Growth25 ข้อระดับกลาง · รวม 52 ข้อบท 14 · เนื้องอกNeoplasia33 ข้อระดับกลาง · รวม 70 ข้อบท 15 · พันธุกรรมและการวินิจฉัยระดับโมเลกุลGenetic Disease & Molecular Diagnosis67 ข้อระดับกลาง · รวม 146 ข้อ
-ยังไม่ได้เลือกบทเรียน กรุณาเลือกอย่างน้อย 1 บท
-ตั้งค่าการสอบ
-ระดับความยากง่าย · จำคำศัพท์และความรู้พื้นฐานกลาง · แนะนำ ★ เชื่อมโยงและเปรียบเทียบยาก · วิเคราะห์กลไกและกรณีศึกษารวมทุกระดับ
-
-จำนวนข้อ10 ข้อ20 ข้อ30 ข้อ50 ข้อ100 ข้อทุกข้อที่เลือกกำหนดเอง
-
-เริ่มทำข้อสอบทบทวนข้อผิดในบทและระดับที่เลือก
-
-จับคู่ภาพกับชื่อโรค
-ดูภาพจากสไลด์ทั้ง 40 ข้อ แล้วเลือกชื่อโรคที่ตรงกับภาพ
-เริ่มจับคู่ภาพ
-ประวัติการสอบ
-
-ล้างประวัติและคะแนน
-
-
-
-
-
-
-
-ข้อต่อไป
-SESSION COMPLETE
-ผลการสอบ
-
-
-คะแนนแยกตามบท
-
-คะแนนแยกตามระดับ
-
-คะแนนแยกตามหัวข้อ
-
-ทบทวนข้อที่ตอบผิด
-
-ทำซ้ำเฉพาะข้อผิดรอบนี้เริ่มสอบใหม่กลับหน้าหลัก
-แหล่งที่มาของคลังข้อสอบ
-
-คลังใหม่จาก PDF ล่าสุดเท่านั้น ระดับง่าย/กลางฝึกประเด็นหลักร่วมกันในรูปแบบต่างกัน ระดับยากเป็นโจทย์ประยุกต์จากสไลด์ ภาพประกอบจะแสดงหลังตอบเพื่อไม่ให้เห็นเฉลยก่อน
-LongSob by Pae2m · ซิงก์บัญชี วิชา และประวัติข้อสอบข้ามเบราว์เซอร์
