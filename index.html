@@ -1,16 +1,5 @@
 <!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5f0ff"><title>LongSob by Pae2m</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script>
-(function () {
-  const BACKEND = "https://my-pathology-study-lab-0775.foamystarfish3.chatgpt.site";
-  const origFetch = window.fetch.bind(window);
-  window.fetch = function (input, init) {
-    if (typeof input === "string" && input.startsWith("/api/")) {
-      input = BACKEND + input;
-    } else if (input instanceof Request && new URL(input.url).origin === location.origin && new URL(input.url).pathname.startsWith("/api/")) {
-      input = new Request(BACKEND + new URL(input.url).pathname + new URL(input.url).search, input);
-    }
-    return origFetch(input, init);
-  };
-})();
+
 </script></head><body><main><header><div><div class="brand">LongSob by Pae2m</div></div><div class="flex hide" id="profileControls">
 <span id="profileName" class="muted"></span>
 <span id="adminBadge" class="tag hide">ผู้ดูแล</span>
