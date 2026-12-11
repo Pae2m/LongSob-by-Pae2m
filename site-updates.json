@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-12",
+    "changes": [
+      "เพิ่มวิชา Ocular Physiology ต่อจาก Ocular Anatomy",
+      "เพิ่มวิชา Pharmacology และ Neuroscience",
+      "รองรับการแยกหัวข้อและคลังข้อสอบของทั้ง 3 วิชา (อยู่ระหว่างเตรียมข้อมูลจากไฟล์เรียน)"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "changes": [
       "เพิ่มวิชา Theoretical Optometry ในหน้าเลือกวิชา",

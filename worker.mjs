@@ -1,6 +1,9 @@
 import {api} from './api.mjs';
 import ocularBank from './ocular-anatomy.json' with {type: 'json'};
 import theoreticalOptometryBank from './theoretical-optometry.json' with {type: 'json'};
+import ocularPhysiologyBank from './ocular-physiology.json' with {type: 'json'};
+import pharmacologyBank from './pharmacology.json' with {type: 'json'};
+import neuroscienceBank from './neuroscience.json' with {type: 'json'};
 import siteUpdates from './site-updates.json' with {type: 'json'};
 
 // Embedded so the subject icon ships with the Worker in a single upload.
@@ -58,7 +61,7 @@ const updatesSection = renderUpdates(siteUpdates);
 
 function questionData(bank) {
     // The quiz renderer reserves chapter for Pathology metadata.
-    return JSON.stringify(bank.map(({id, q, options, answer, why}) => ({id, q, options, answer, why})))
+    return JSON.stringify(bank.map(({id, q, options, answer, why, chapter, topic}) => ({id, q, options, answer, why, topic: chapter || topic})))
         .replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 }
 
@@ -74,7 +77,15 @@ const connectSubjectBanks = `<script>
         questions: ${questionData(theoreticalOptometryBank)},
     };
     const optometryIcon = '${theoreticalOptometryIcon}';
-    const sharedSubjects = [OCULAR_ANATOMY, theoreticalOptometry];
+    const newSubjects = [
+        {id: 'ocular-physiology', name: 'Ocular Physiology', questions: ${questionData(ocularPhysiologyBank)}},
+        {id: 'pharmacology', name: 'Pharmacology', questions: ${questionData(pharmacologyBank)}},
+        {id: 'neuroscience', name: 'Neuroscience', questions: ${questionData(neuroscienceBank)}},
+    ];
+    const sharedSubjects = [OCULAR_ANATOMY, ...newSubjects, theoreticalOptometry];
+    const iconPaths = Object.fromEntries([...newSubjects, theoreticalOptometry].map(item => [item.id, '/icons/' + item.id + '.png?v=1']));
+    const originalImportedTopic = importedTopic;
+    importedTopic = question => originalImportedTopic(question) || question.topic || '';
 
     const questionKey = question => question.q.normalize('NFC').trim().replace(/\\s+/g, ' ').toLowerCase();
     const withSharedQuestions = item => {
@@ -103,15 +114,16 @@ const connectSubjectBanks = `<script>
                     .find(entry => normalizedName(entry.querySelector('strong')?.textContent ?? '') === name);
                 const count = button?.querySelector('small');
                 if (count) count.textContent = questionCount(withSharedQuestions(imported));
-                if (shared === theoreticalOptometry) {
+                if (iconPaths[shared.id]) {
                     const icon = button?.querySelector('.subject-icon');
-                    if (icon) icon.src = optometryIcon;
+                    if (icon) { icon.onerror = () => { icon.onerror = null; icon.src = '/icons/study.png?v=1'; }; icon.src = iconPaths[shared.id]; }
                 }
-            } else if (shared === theoreticalOptometry) {
+            } else if (iconPaths[shared.id]) {
                 const button = node('button', '', 'subject-button');
                 const icon = document.createElement('img');
                 icon.className = 'subject-icon';
-                icon.src = optometryIcon;
+                icon.src = iconPaths[shared.id];
+                icon.onerror = () => { icon.onerror = null; icon.src = '/icons/study.png?v=1'; };
                 icon.alt = '';
                 icon.width = 44;
                 icon.height = 44;
@@ -123,6 +135,12 @@ const connectSubjectBanks = `<script>
                 list.append(button);
             }
         }
+        // Keep physiology immediately after anatomy, including imported subjects.
+        const findButton = name => [...list.querySelectorAll('.subject-button')]
+            .find(button => normalizedName(button.querySelector('strong')?.textContent ?? '') === normalizedName(name));
+        const anatomyButton = findButton('Ocular Anatomy');
+        const physiologyButton = findButton('Ocular Physiology');
+        if (anatomyButton && physiologyButton) anatomyButton.after(physiologyButton);
     };
     $('subjectsBtn').onclick = showSubjects;
 })();
