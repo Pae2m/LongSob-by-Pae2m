@@ -3,8 +3,8 @@
     "date": "2026-12-12",
     "changes": [
       "เพิ่มปุ่มย้อนกลับ",
-      "จัดหัวแยก Midterm / Final พร้อมสีและปุ่มเลือกกลุ่ม Quiz ของ Pharmacology และ Neuroscience",
-      "ระบุ Lecture / Lab ตาม มคอ. สำหรับ Ocular Anatomy และ Pathology ",
+      "จัดหัวแยก Midterm / Final และ Quiz ของ Pharmacology และ Neuroscience",
+      "ระบุ Lecture ทุกวิชา ",
       "Ocular Anatomy: เพิ่มรายการหัวข้อตามไฟล์เรียนครบ 13 หัวข้อ (ข้อสอบของหัวข้อใหม่จะเพิ่มตามมา)",
       "Ocular Physiology: เพิ่มรายการหัวข้อตามไฟล์เรียน 11 หัวข้อ (ข้อสอบจะเพิ่มตามมา)"
       
