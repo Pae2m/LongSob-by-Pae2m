@@ -2,12 +2,17 @@
   {
     "date": "2026-12-12",
     "changes": [
+      "Ocular Anatomy: เพิ่มข้อสอบ Introduction & Osteology of the Orbit 14 ข้อ และ Extraocular Muscles 12 ข้อ (รวมเป็น 246 ข้อ)"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "changes": [
       "เพิ่มปุ่มย้อนกลับ",
       "จัดหัวแยก Midterm / Final และ Quiz ของ Pharmacology และ Neuroscience",
       "ระบุ Lecture ทุกวิชา ",
       "Ocular Anatomy: เพิ่มรายการหัวข้อตามไฟล์เรียนครบ 13 หัวข้อ (ข้อสอบของหัวข้อใหม่จะเพิ่มตามมา)",
       "Ocular Physiology: เพิ่มรายการหัวข้อตามไฟล์เรียน 11 หัวข้อ (ข้อสอบจะเพิ่มตามมา)"
-      
     ]
   },
   {
@@ -16,7 +21,6 @@
       "เพิ่มวิชา Ocular Physiology",
       "เพิ่มวิชา Pharmacology",
       "เพิ่มวิชา Neuroscience"
-      
     ]
   },
   {
