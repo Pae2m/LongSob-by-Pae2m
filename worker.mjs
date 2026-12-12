@@ -87,6 +87,44 @@ const connectSubjectBanks = `<script>
     const originalImportedTopic = importedTopic;
     importedTopic = question => originalImportedTopic(question) || question.topic || '';
 
+    // Planned topics from the lecture files. Topics without questions yet are listed as "coming soon".
+    const plannedTopics = {
+        'ocular anatomy': ['Embryology', 'Osteology of the Orbit', 'Extraocular Muscles', 'Eyelid & Conjunctiva',
+            'Lacrimal Apparatus', 'Cornea & Sclera', 'Limbus', 'Uvea', 'Lens & Vitreous', 'Retina',
+            'Cranial Nerves', 'Optic Nerve', 'Blood Supply'],
+        'ocular physiology': ['Ocular Development & Functional Maturation', 'Functional Anatomy of Orbit & Ocular Protection',
+            'Eyelid Physiology', 'Cornea', 'Lens & Accommodation', 'Vitreous', 'Retina', 'Retinal Circuit',
+            'Pupillary Physiology', 'Visual Pathway', 'Ocular Circulation'],
+    };
+    document.head.append(Object.assign(document.createElement('style'), {
+        textContent: '.chapter.planned{opacity:.6;cursor:default}.chapter.planned:hover{transform:none;box-shadow:none}',
+    }));
+    const plannedLabel = topic => {
+        const label = node('div', '', 'chapter planned');
+        const copy = node('span', '', 'chapter-copy');
+        copy.append(node('b', topic), node('small', 'ยังไม่มีข้อสอบ · เร็ว ๆ นี้'));
+        label.append(copy);
+        return label;
+    };
+    const originalRenderTopicSelector = renderTopicSelector;
+    renderTopicSelector = item => {
+        originalRenderTopicSelector(item);
+        const planned = plannedTopics[normalizedName(item.name)];
+        if (!planned) return;
+        const box = $('topicChoices');
+        const existing = new Map([...box.querySelectorAll('label.chapter')]
+            .map(label => [label.querySelector('input')?.value, label]));
+        const ordered = planned.map(topic => existing.get(topic) ?? plannedLabel(topic));
+        for (const [topic, label] of existing) if (!planned.includes(topic)) ordered.push(label);
+        box.replaceChildren(...ordered);
+        $('topicPanel').classList.remove('hide');
+        if (!existing.size) {
+            $('topicSummary').textContent = 'หัวข้อตามไฟล์เรียน · ข้อสอบจะเพิ่มเร็ว ๆ นี้';
+            $('allTopics').disabled = true;
+            $('noTopics').disabled = true;
+        }
+    };
+
     const questionKey = question => question.q.normalize('NFC').trim().replace(/\\s+/g, ' ').toLowerCase();
     const withSharedQuestions = item => {
         const shared = sharedSubjects.find(entry => normalizedName(entry.name) === normalizedName(item.name));
