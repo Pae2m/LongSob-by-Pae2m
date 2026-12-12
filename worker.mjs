@@ -228,6 +228,46 @@ const connectSubjectBanks = `<script>
         const physiologyButton = findButton('Ocular Physiology');
         if (anatomyButton && physiologyButton) anatomyButton.after(physiologyButton);
     };
+    // Stay signed in and on the same page after a refresh: keep a snapshot in sessionStorage
+    // (cleared when the tab closes or the user signs out) and restore it on load.
+    {
+        const SESSION_KEY = 'longsob-session-v1';
+        let screenName = 'login';
+        const originalShow = show;
+        show = next => { originalShow(next); screenName = next; };
+        const forgetSession = () => { try { sessionStorage.removeItem(SESSION_KEY); } catch {} };
+        const saveSession = () => {
+            try {
+                if (!cloud || !profile) { forgetSession(); return; }
+                sessionStorage.setItem(SESSION_KEY, JSON.stringify({
+                    savedAt: Date.now(), profile, subjectId: subject?.id, screen: screenName,
+                    cloud: {token: cloud.token, studentId: cloud.studentId, revision: cloud.revision,
+                        progress: cloud.progress, dirty: cloud.dirty},
+                }));
+            } catch {}
+        };
+        window.addEventListener('pagehide', saveSession);
+        window.addEventListener('beforeunload', saveSession);
+        document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveSession(); });
+        $('signOut').onclick = () => { forgetSession(); signOut(); };
+
+        let saved = null;
+        try { saved = JSON.parse(sessionStorage.getItem(SESSION_KEY)); } catch {}
+        if (saved?.cloud?.token && validProfile(saved.profile) && saved.cloud.studentId === saved.profile.studentId
+            && Date.now() - saved.savedAt < 20 * 60 * 60 * 1000) {
+            cloud = {
+                token: saved.cloud.token, studentId: saved.cloud.studentId, revision: saved.cloud.revision,
+                progress: saved.cloud.progress, dirty: Boolean(saved.cloud.dirty), conflict: false, saving: null,
+            };
+            openProfile(saved.profile);
+            if (cloud.dirty) queueCloud(cloud);
+            const target = [PATHOLOGY, ...sharedSubjects, ...customSubjects()].find(item => item.id === saved.subjectId);
+            if (saved.screen === 'students' && isLocalAdmin()) $('studentsNav').onclick();
+            else if (target && ['home', 'quiz', 'result'].includes(saved.screen)) openSubject(target);
+        } else {
+            forgetSession();
+        }
+    }
     $('subjectsBtn').onclick = showSubjects;
 })();
 </script>`;
