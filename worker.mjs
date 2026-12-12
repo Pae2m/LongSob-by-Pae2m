@@ -87,43 +87,91 @@ const connectSubjectBanks = `<script>
     const originalImportedTopic = importedTopic;
     importedTopic = question => originalImportedTopic(question) || question.topic || '';
 
-    // Planned topics from the lecture files. Topics without questions yet are listed as "coming soon".
-    const plannedTopics = {
-        'ocular anatomy': ['Embryology', 'Osteology of the Orbit', 'Extraocular Muscles', 'Eyelid & Conjunctiva',
-            'Lacrimal Apparatus', 'Cornea & Sclera', 'Limbus', 'Uvea', 'Lens & Vitreous', 'Retina',
-            'Cranial Nerves', 'Optic Nerve', 'Blood Supply'],
-        'ocular physiology': ['Ocular Development & Functional Maturation', 'Functional Anatomy of Orbit & Ocular Protection',
-            'Eyelid Physiology', 'Cornea', 'Lens & Accommodation', 'Vitreous', 'Retina', 'Retinal Circuit',
-            'Pupillary Physiology', 'Visual Pathway', 'Ocular Circulation'],
-    };
+    // Course plan: lecture numbers and examination scopes from the six TQF3 documents.
+    const coursePlans = {"ocular physiology":[{"n":1,"title":"Ocular Development and Functional Maturation","key":"Ocular Development and Functional Maturation","exam":"Midterm","quiz":null,"lab":false},{"n":2,"title":"Functional Anatomy of Orbit and Ocular Protection","key":"Functional Anatomy of Orbit and Ocular Protection","exam":"Midterm","quiz":null,"lab":false},{"n":3,"title":"Ocular Motility and Eye Movement Control","key":"Ocular Motility and Eye Movement Control","exam":"Midterm","quiz":null,"lab":false},{"n":4,"title":"Eyelid Physiology and Ocular Surface Protection","key":"Eyelid Physiology and Ocular Surface Protection","exam":"Midterm","quiz":null,"lab":false},{"n":5,"title":"Tear Film and Lacrimal Physiology","key":"Tear Film and Lacrimal Physiology","exam":"Midterm","quiz":null,"lab":false},{"n":6,"title":"Corneal and Scleral Physiology","key":"Corneal and Scleral Physiology","exam":"Midterm","quiz":null,"lab":false},{"n":7,"title":"Ciliary Body Physiology and Aqueous Humor Dynamics and Intraocular Pressure Regulation","key":"Ciliary Body Physiology and Aqueous Humor Dynamics and Intraocular Pressure Regulation","exam":"Midterm","quiz":null,"lab":false},{"n":8,"title":"Pupillary Physiology and Autonomic Control","key":"Pupillary Physiology and Autonomic Control","exam":"Final","quiz":null,"lab":false},{"n":9,"title":"Lens Physiology and Accommodation","key":"Lens Physiology and Accommodation","exam":"Final","quiz":null,"lab":false},{"n":10,"title":"Vitreous Physiology and Ocular Homeostasis","key":"Vitreous Physiology and Ocular Homeostasis","exam":"Final","quiz":null,"lab":false},{"n":11,"title":"Retina I: Photoreceptor Physiology and Phototransduction","key":"Retina I: Photoreceptor Physiology and Phototransduction","exam":"Final","quiz":null,"lab":false},{"n":12,"title":"Retina II: Retinal Signal Processing and Visual Adaptation","key":"Retina II: Retinal Signal Processing and Visual Adaptation","exam":"Final","quiz":null,"lab":false},{"n":13,"title":"Visual Pathway Physiology","key":"Visual Pathway Physiology","exam":"Final","quiz":null,"lab":false},{"n":14,"title":"Ocular Circulation and Neural Regulation","key":"Ocular Circulation and Neural Regulation","exam":"Final","quiz":null,"lab":false},{"n":15,"title":"Integrated Ocular Physiology and Visual Function","key":"Integrated Ocular Physiology and Visual Function","exam":"Final","quiz":null,"lab":false}],"neuroscience":[{"n":1,"title":"The nervous system / Neuron excitation","key":"The nervous system / Neuron excitation","exam":"Midterm","quiz":1,"lab":false},{"n":2,"title":"Synapses","key":"Synapses","exam":"Midterm","quiz":1,"lab":false},{"n":3,"title":"Neurotransmitters","key":"Neurotransmitters","exam":"Midterm","quiz":1,"lab":false},{"n":4,"title":"Motor system, motor function","key":"Motor system, motor function","exam":"Midterm","quiz":1,"lab":false},{"n":5,"title":"Special Senses – Hearing and equilibrium / Smell and taste","key":"Special Senses – Hearing and equilibrium / Smell and taste","exam":"Final","quiz":2,"lab":false},{"n":6,"title":"Special Senses – Vision/Visual system (Highlight)","key":"Special Senses – Vision/Visual system (Highlight)","exam":"Final","quiz":2,"lab":false},{"n":7,"title":"Movement: cortex, cerebellum and basal ganglia","key":"Movement: cortex, cerebellum and basal ganglia","exam":"Final","quiz":2,"lab":false},{"n":8,"title":"Brain and behavior","key":"Brain and behavior","exam":"Final","quiz":2,"lab":false}],"pharmacology":[{"n":1,"title":"บทนำสู่วิชาเภสัชวิทยา: เภสัชจลนศาสตร์ เภสัชพลศาสตร์ / รูปแบบผลิตภัณฑ์ยาและใบสั่งยา / การคำนวณขนาดยา","key":"บทนำสู่วิชาเภสัชวิทยา: เภสัชจลนศาสตร์ เภสัชพลศาสตร์ / รูปแบบผลิตภัณฑ์ยาและใบสั่งยา / การคำนวณขนาดยา","exam":"Midterm","quiz":1,"lab":false},{"n":2,"title":"ปฏิกิริยาระหว่างยาและอาการไม่พึงประสงค์ยา / บทนำสู่ยาที่ออกฤทธิ์ต่อระบบประสาทอัตโนมัติ","key":"ปฏิกิริยาระหว่างยาและอาการไม่พึงประสงค์ยา / บทนำสู่ยาที่ออกฤทธิ์ต่อระบบประสาทอัตโนมัติ","exam":"Midterm","quiz":1,"lab":false},{"n":3,"title":"ยาขับปัสสาวะ / ยารักษาโรคหัวใจขาดเลือด / ยาที่ใช้ในโรคความดันโลหิตสูง","key":"ยาขับปัสสาวะ / ยารักษาโรคหัวใจขาดเลือด / ยาที่ใช้ในโรคความดันโลหิตสูง","exam":"Midterm","quiz":1,"lab":false},{"n":4,"title":"ยาลดไขมันในเลือด / ยาละลายลิ่มเลือดและยาต้านเกล็ดเลือด / ยารักษาโรคหัวใจล้มเหลว","key":"ยาลดไขมันในเลือด / ยาละลายลิ่มเลือดและยาต้านเกล็ดเลือด / ยารักษาโรคหัวใจล้มเหลว","exam":"Midterm","quiz":1,"lab":false},{"n":5,"title":"ยาต้านลิ่มเลือดและยาที่ใช้ในโรคหัวใจเต้นผิดปกติ / ยาที่ออกฤทธิ์ต่อระบบประสาทส่วนกลาง","key":"ยาต้านลิ่มเลือดและยาที่ใช้ในโรคหัวใจเต้นผิดปกติ / ยาที่ออกฤทธิ์ต่อระบบประสาทส่วนกลาง","exam":"Midterm","quiz":2,"lab":false},{"n":6,"title":"ยาเบาหวาน / ยาสเตียรอยด์ / ยาคุมกำเนิด","key":"ยาเบาหวาน / ยาสเตียรอยด์ / ยาคุมกำเนิด","exam":"Midterm","quiz":2,"lab":false},{"n":7,"title":"ยาที่ใช้ในโรคธัยรอยด์ / ยาที่เกี่ยวข้องกับทางเดินหายใจ","key":"ยาที่ใช้ในโรคธัยรอยด์ / ยาที่เกี่ยวข้องกับทางเดินหายใจ","exam":"Midterm","quiz":2,"lab":false},{"n":8,"title":"ยาแก้ปวด ลดไข้และยาต้านการอักเสบ / ยารักษาโรคเก๊าต์ / การใช้ยาในกลุ่มประชากรพิเศษ","key":"ยาแก้ปวด ลดไข้และยาต้านการอักเสบ / ยารักษาโรคเก๊าต์ / การใช้ยาในกลุ่มประชากรพิเศษ","exam":"Final","quiz":3,"lab":false},{"n":9,"title":"ยาที่เกี่ยวข้องกับทางเดินอาหาร / Antibacterial agents","key":"ยาที่เกี่ยวข้องกับทางเดินอาหาร / Antibacterial agents","exam":"Final","quiz":3,"lab":false},{"n":10,"title":"Antiviral drugs / ยาแก้พิษ / ยาฆ่าเชื้อและยาทำลายเชื้อ","key":"Antiviral drugs / ยาแก้พิษ / ยาฆ่าเชื้อและยาทำลายเชื้อ","exam":"Final","quiz":3,"lab":false},{"n":11,"title":"Anticancer drugs","key":"Anticancer drugs","exam":"Final","quiz":3,"lab":false},{"n":12,"title":"Antifungal, antiparasitic and antimalarial drugs","key":"Antifungal, antiparasitic and antimalarial drugs","exam":"Final","quiz":4,"lab":false},{"n":13,"title":"ยาสมุนไพร / การใช้สมุนไพรในการรักษาโรค / ยาที่ใช้รักษาโรคผิวหนัง / ผลิตภัณฑ์เสริมสร้างภูมิคุ้มกันโรค","key":"ยาสมุนไพร / การใช้สมุนไพรในการรักษาโรค / ยาที่ใช้รักษาโรคผิวหนัง / ผลิตภัณฑ์เสริมสร้างภูมิคุ้มกันโรค","exam":"Final","quiz":4,"lab":false},{"n":14,"title":"วิตามินและแร่ธาตุ","key":"วิตามินและแร่ธาตุ","exam":"Final","quiz":4,"lab":false},{"n":15,"title":"การจัดแบ่งประเภทยาตามกฎหมาย / การใช้ยาอย่างสมเหตุสมผล","key":"การจัดแบ่งประเภทยาตามกฎหมาย / การใช้ยาอย่างสมเหตุสมผล","exam":"Final","quiz":4,"lab":false}],"theoretical optometry":[{"n":1,"title":"Introduction to visual optics and propagation of light (1)","key":"Introduction to visual optics and propagation of light (1)","exam":"Midterm","quiz":null,"lab":false},{"n":2,"title":"Introduction to visual optics and propagation of light (2)","key":"Introduction to visual optics and propagation of light (2)","exam":"Midterm","quiz":null,"lab":false},{"n":3,"title":"Normal development of the eye, refractive status, incidence and distribution of refractive error","key":"Normal development of the eye, refractive status, incidence and distribution of refractive error","exam":"Midterm","quiz":null,"lab":false},{"n":4,"title":"Visual system","key":"Visual system","exam":"Midterm","quiz":null,"lab":false},{"n":5,"title":"Binocular vision","key":"Binocular vision","exam":"Midterm","quiz":null,"lab":false},{"n":6,"title":"Case History","key":"Case History","exam":"Midterm","quiz":null,"lab":false},{"n":7,"title":"Introduction to refractive status determination","key":"Introduction to refractive status determination","exam":"Midterm","quiz":null,"lab":false},{"n":8,"title":"Hyperopia","key":"Hyperopia","exam":"Final","quiz":null,"lab":false},{"n":9,"title":"Myopia","key":"Myopia","exam":"Final","quiz":null,"lab":false},{"n":10,"title":"Astigmatism","key":"Astigmatism","exam":"Final","quiz":null,"lab":false},{"n":11,"title":"Accommodation (1)","key":"Accommodation (1)","exam":"Final","quiz":null,"lab":false},{"n":12,"title":"Accommodation (2)","key":"Accommodation (2)","exam":"Final","quiz":null,"lab":false},{"n":13,"title":"Presbyopia","key":"Presbyopia","exam":"Final","quiz":null,"lab":false},{"n":14,"title":"Vergence eye movements","key":"Vergence eye movements","exam":"Final","quiz":null,"lab":false},{"n":15,"title":"Amblyopia, Anisometropia and Aniseikonia","key":"Amblyopia, Anisometropia and Aniseikonia","exam":"Final","quiz":null,"lab":false}],"ocular anatomy":[{"n":1,"title":"General Embryology","key":"General Embryology","exam":"Midterm","quiz":null,"lab":true},{"n":2,"title":"Introduction & Osteology of the Orbit","key":"Introduction & Osteology of the Orbit","exam":"Midterm","quiz":null,"lab":true},{"n":3,"title":"Extraocular Muscles (EOMs) & Orbital Fascia","key":"Extraocular Muscles (EOMs) & Orbital Fascia","exam":"Midterm","quiz":null,"lab":true},{"n":4,"title":"The Eyelids & Conjunctiva","key":"The Eyelids & Conjunctiva","exam":"Midterm","quiz":null,"lab":true},{"n":5,"title":"The Lacrimal System","key":"The Lacrimal System","exam":"Midterm","quiz":null,"lab":true},{"n":6,"title":"Cornea & Sclera","key":"Cornea & Sclera","exam":"Midterm","quiz":null,"lab":true},{"n":7,"title":"The Limbus, Anterior Chamber and Posterior Chamber","key":"The Limbus, Anterior Chamber and Posterior Chamber","exam":"Midterm","quiz":null,"lab":true},{"n":8,"title":"Uveal Tract (Iris, Ciliary Body, Choroid)","key":"Uvea","exam":"Final","quiz":null,"lab":true},{"n":9,"title":"The Lens & Vitreous Body","key":"Lens & Vitreous","exam":"Final","quiz":null,"lab":true},{"n":10,"title":"Retina I: Layers & Cells","key":"Retina","exam":"Final","quiz":null,"lab":true},{"n":11,"title":"Retina II: Topography & RPE","key":"Retina","exam":"Final","quiz":null,"lab":true},{"n":12,"title":"Ocular Blood Supply","key":"Blood Supply","exam":"Final","quiz":null,"lab":true},{"n":13,"title":"Cranial Nerves of the Orbit","key":"Cranial Nerves","exam":"Final","quiz":null,"lab":true},{"n":14,"title":"Visual Pathway (Anatomical Overview)","key":"Optic Nerve","exam":"Final","quiz":null,"lab":true},{"n":15,"title":"Comprehensive Review / Integrated Ocular Anatomy","key":"Comprehensive Review / Integrated Ocular Anatomy","exam":"Final","quiz":null,"lab":true}],"pathology":[{"n":1,"title":"Introduction to Pathology","key":"Introduction to Pathology","exam":"Midterm","quiz":null,"lab":true},{"n":2,"title":"Cellular adaptation, Cell injury and Cell death","key":"Cellular adaptation, Cell injury and Cell death","exam":"Midterm","quiz":null,"lab":true},{"n":3,"title":"Inflammation","key":"Inflammation","exam":"Midterm","quiz":null,"lab":true},{"n":4,"title":"Tissue Repair and Healing","key":"Tissue Repair and Healing","exam":"Midterm","quiz":null,"lab":true},{"n":5,"title":"Hemodynamic disorders, Thromboembolic Diseases and Shock","key":"Hemodynamic disorders, Thromboembolic Diseases and Shock","exam":"Midterm","quiz":null,"lab":true},{"n":6,"title":"Immunopathology","key":"Immunopathology","exam":"Midterm","quiz":null,"lab":true},{"n":7,"title":"Bacterial infection","key":"Bacterial infection","exam":"Midterm","quiz":null,"lab":true},{"n":8,"title":"Fungal infection","key":"fungal","exam":"Midterm","quiz":null,"lab":true},{"n":9,"title":"Viral infection","key":"viral","exam":"Final","quiz":null,"lab":true},{"n":10,"title":"Parasitic Infection","key":"parasite","exam":"Final","quiz":null,"lab":true},{"n":11,"title":"Abnormal Growth","key":"growth","exam":"Final","quiz":null,"lab":true},{"n":12,"title":"Nutritional Pathology","key":"nutrition","exam":"Final","quiz":null,"lab":true},{"n":13,"title":"Environmental Pathology","key":"environment","exam":"Final","quiz":null,"lab":true},{"n":14,"title":"Neoplasia","key":"neoplasia","exam":"Final","quiz":null,"lab":true},{"n":15,"title":"Genetic disease and Molecular Diagnosis","key":"genetic","exam":"Final","quiz":null,"lab":true}]};
     document.head.append(Object.assign(document.createElement('style'), {
-        textContent: '.chapter.planned{opacity:.6;cursor:default}.chapter.planned:hover{transform:none;box-shadow:none}',
+        textContent: '.chapter.planned{opacity:.75;cursor:default}.chapter.planned:hover{transform:none;box-shadow:none}.exam-group{grid-column:1/-1;display:grid;gap:8px;margin:8px 0 16px}.exam-heading{font-size:1rem;margin:0;padding:10px 12px;border-radius:10px;background:#dbeafe;color:#1e40af}.exam-group.final .exam-heading{background:#fce7f3;color:#9d174d}.exam-group .chapter{border-inline-start:4px solid #60a5fa}.exam-group.final .chapter{border-inline-start-color:#f472b6}.exam-group .chapter[data-quiz="1"]{border-inline-start-color:#0d9488}.exam-group .chapter[data-quiz="2"]{border-inline-start-color:#d97706}.exam-group .chapter[data-quiz="3"]{border-inline-start-color:#7c3aed}.exam-group .chapter[data-quiz="4"]{border-inline-start-color:#db2777}.exam-meta{font-weight:600;font-size:.8rem;color:var(--muted)}.exam-actions{display:flex;flex-wrap:wrap;gap:6px}.course-back{margin-bottom:12px}',
     }));
-    const plannedLabel = topic => {
-        const label = node('div', '', 'chapter planned');
-        const copy = node('span', '', 'chapter-copy');
-        copy.append(node('b', topic), node('small', 'ยังไม่มีข้อสอบ · เร็ว ๆ นี้'));
-        label.append(copy);
-        return label;
-    };
     const originalRenderTopicSelector = renderTopicSelector;
+    const makePlanned = title => {
+        const row = node('div', '', 'chapter planned');
+        const copy = node('span', '', 'chapter-copy');
+        copy.append(node('b', title), node('small', 'ยังไม่มีข้อสอบแยกสำหรับหัวข้อนี้'));
+        row.append(copy); return row;
+    };
+    function arrangePlan(box, plan, pathology) {
+        const existing = new Map([...box.querySelectorAll('label.chapter')].map(label => {
+            const input = label.querySelector('input');
+            return [pathology ? input.dataset.chapter : input.value, label];
+        }));
+        const used = new Set();
+        const sections = [];
+        for (const exam of ['Midterm', 'Final']) {
+            const rows = plan.filter(entry => entry.exam === exam);
+            if (!rows.length) continue;
+            const section = node('section', '', 'exam-group ' + exam.toLowerCase());
+            section.append(node('h3', exam + ' · Lecture ' + rows[0].n + '–' + rows[rows.length-1].n, 'exam-heading'));
+            const actions = node('div', '', 'exam-actions');
+            const selectGroup = (quiz, title) => {
+                const btn = node('button', title); btn.type = 'button';
+                btn.onclick = () => {
+                    const keys = new Set(rows.filter(r => !quiz || r.quiz === quiz).map(r => r.key));
+                    for (const [key, label] of existing) label.querySelector('input').checked = keys.has(key);
+                    refresh();
+                };
+                btn.disabled = !rows.some(r => (!quiz || r.quiz === quiz) && existing.has(r.key));
+                actions.append(btn);
+            };
+            selectGroup(null, 'เลือกเฉพาะ ' + exam);
+            for (const quiz of new Set(rows.map(r => r.quiz).filter(Boolean))) selectGroup(quiz, 'เลือก Quiz ' + quiz);
+            section.append(actions);
+            for (const entry of rows) {
+                if (used.has(entry.key) && existing.has(entry.key)) continue;
+                const label = existing.get(entry.key) || makePlanned(entry.title);
+                const combined = rows.filter(r => r.key === entry.key);
+                const copy = label.querySelector('.chapter-copy');
+                const title = combined.map(r => r.title).join(' / ');
+                copy.querySelector('b').textContent = title;
+                const oldMeta = copy.querySelector('.chapter-num, .exam-meta'); if (oldMeta) oldMeta.remove();
+                const numbers = combined.map(r => r.n).join('–');
+                copy.prepend(node('span', 'Lecture ' + numbers + (entry.lab ? ' · มี Lab ' + numbers + ' ตาม มคอ.' : '') + (entry.quiz ? ' · Quiz ' + entry.quiz : ''), 'exam-meta'));
+                if (entry.quiz) label.dataset.quiz = String(entry.quiz);
+                if (combined.length > 1 && existing.has(entry.key)) copy.append(node('small', 'คลังข้อสอบรวมทั้งสองหัวข้อ'));
+                if (entry.lab && existing.has(entry.key)) copy.append(node('small', 'ยังไม่ได้แยกคลัง Lecture / Lab'));
+                section.append(label); used.add(entry.key);
+            }
+            sections.push(section);
+        }
+        const extra = [...existing].filter(([key]) => !used.has(key));
+        if (extra.length) { const section = node('section', '', 'exam-group'); section.append(node('h3', 'หัวข้อเพิ่มเติมจากคลังเดิม', 'exam-heading'), ...extra.map(([,label]) => label)); sections.push(section); }
+        box.replaceChildren(...sections);
+    }
+    let pathologyArranged = false;
     renderTopicSelector = item => {
         originalRenderTopicSelector(item);
-        const planned = plannedTopics[normalizedName(item.name)];
-        if (!planned) return;
+        const plan = coursePlans[normalizedName(item.name)];
+        if (!plan) return;
+        if (item === PATHOLOGY) {
+            if (!pathologyArranged) { arrangePlan($('chapters'), plan, true); pathologyArranged = true; }
+            return;
+        }
         const box = $('topicChoices');
-        const existing = new Map([...box.querySelectorAll('label.chapter')]
-            .map(label => [label.querySelector('input')?.value, label]));
-        const ordered = planned.map(topic => existing.get(topic) ?? plannedLabel(topic));
-        for (const [topic, label] of existing) if (!planned.includes(topic)) ordered.push(label);
-        box.replaceChildren(...ordered);
+        arrangePlan(box, plan, false);
         $('topicPanel').classList.remove('hide');
-        if (!existing.size) {
-            $('topicSummary').textContent = 'หัวข้อตามไฟล์เรียน · ข้อสอบจะเพิ่มเร็ว ๆ นี้';
-            $('allTopics').disabled = true;
-            $('noTopics').disabled = true;
+        if (!topicInputs().length) {
+            $('topicSummary').textContent = 'หัวข้อตาม มคอ. · ยังไม่มีข้อสอบ';
+            $('allTopics').disabled = true; $('noTopics').disabled = true;
         }
     };
+    // Back navigation preserves the stored active round and existing question IDs.
+    for (const [id, title, action] of [
+        ['home', '← กลับหน้าเลือกวิชา', () => showSubjects()],
+        ['quiz', '← กลับหน้าวิชา (บันทึกรอบไว้)', () => goHome()],
+        ['result', '← กลับหน้าวิชา', () => goHome()],
+        ['students', '← กลับหน้าเลือกวิชา', () => showSubjects()],
+    ]) {
+        const button = node('button', title, 'course-back'); button.type = 'button'; button.onclick = action; $(id).prepend(button);
+    }
 
     const questionKey = question => question.q.normalize('NFC').trim().replace(/\\s+/g, ' ').toLowerCase();
     const withSharedQuestions = item => {
